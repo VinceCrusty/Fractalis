@@ -8,6 +8,10 @@
 
 </div>
 
+![Soft Mandelbox Torus, a blue interior of nested, ribbed arches](docs/images/soft-mandelbox-torus.jpg)
+
+*Inside **Soft Mandelbox Torus**. Find any of the scenes pictured here by typing its name into the search box on PC.*
+
 Fly into a cavern and pick a tiny gap in the rock. **Auto Scale** shrinks you as you approach, until the gap opens into a canyon of its own. Land on the wall, climb a ridge, or change the formula and watch the landscape rebuild around you.
 
 > **Free at launch · First public build coming soon**  
@@ -48,6 +52,10 @@ Browse hundreds of examples grouped by structure, pick a collection, or page thr
 - **My Worlds** gives each saved view its own card. Use **…** to rename, update, share or remove it. Choose **Generate** on a compatible card to create a relative of that particular world.
 - **Import on PC** opens saved Fractalis worlds (`.fworld`) and supported Mandelbulber scenes (`.fract`) with Ctrl+O. Formula and renderer support varies between scenes.
 
+| [![Basalt Constellation, an orange lattice suspended in a star field](docs/images/basalt-constellation.jpg)](docs/images/basalt-constellation.jpg) | [![The Seahorse Coast, a 2D Mandelbrot zoom with dark coves and glowing filaments](docs/images/seahorse-coast.jpg)](docs/images/seahorse-coast.jpg) |
+| :--- | :--- |
+| **Basalt Constellation** · In 3D, fly toward one of the larger openings, then turn around and look back through the lattice. | **Mandelbrot · The Seahorse Coast** · In 2D, follow one glowing filament until it splits. Zoom around the split to find the next spiral. |
+
 ## Generating a world
 
 | What you want to keep | Where to start | What changes |
@@ -60,6 +68,8 @@ Browse hundreds of examples grouped by structure, pick a collection, or page thr
 
 A seed is useful for repeating an experiment with the same settings. Save the **world** if you also want to preserve manual changes and the exact view you found.
 
+**One find, three experiments.** Save a view you like, then open its **…** menu in My Worlds and choose **Generate**. This keeps the formula or combination that produced the view. For a smaller change, reopen the saved world and use **Mutate this world** with a low strength. For a third version, leave the geometry alone and load a look from **My materials**. Save each as a new world if you want to compare them side by side in the gallery.
+
 ### Scene Composer and Architecture
 
 **Scene Composer** separates the ground, centerpiece and surroundings. Try **The Hanging Citadel**, then change the ground to **Silk dunes** or **Basalt coast**. Use **Centerpiece → From Worlds** to bring in a gallery favorite or one of your saved scenes. Adjust the center size and height independently of the surrounding forms. **Frame center** takes you back to the main object.
@@ -69,6 +79,8 @@ A seed is useful for repeating an experiment with the same settings. Save the **
 ## Fractal Evolution
 
 Open **Generator → Fractal Evolution → Start Discover** to search for new shapes by changing the calculation repeated inside the fractal. A program might fold space, swap two axes, apply a scaling rule and feed the result into the next iteration. The GPU tests candidates locally and presents a shortlist you can open, explore and edit.
+
+**What does the search look for?** Discover starts with 72 candidate programs and evaluates them from three viewpoints. A silhouette can look complex head-on and turn out to be almost flat from the side. The search compares outlines, depth and fine detail to help you find shapes worth entering. You make the final selection. Wild Mode tries 96 longer programs, so it can take more GPU time.
 
 | Mode | How to use it |
 | --- | --- |
@@ -94,6 +106,10 @@ The available controls follow the current formula. A single formula may have ext
 - **Sculpt** lets you work on a miniature in VR. Hold the model in one hand and position a **Slice** or **Fold** with the other. On desktop, set the axes and values directly.
 - **Animation** moves the shape while you explore. Try rotation, morphing and **Formula speed** on an animated world. Use [Recording](#photos-and-video) to plan a camera move or make a movie.
 
+![The desktop Shape editor beside the gold Mandelbulb of Aureate Citadel](docs/images/shape-editor.jpg)
+
+**Try it in Aureate Citadel.** In **Fractal → Shape**, vary **Power** a little at a time and watch the large lobes reorganize. Return to the starting value, then increase **Iterations** while looking at the rim of a lobe. Power changes the rule itself. More iterations let the renderer follow the rule farther into fine detail, at a higher GPU cost.
+
 ## Materials and wildlife
 
 **Material** has five tabs. Try the same view in each one to see how much of a landscape comes from its surface.
@@ -106,6 +122,12 @@ The available controls follow the current formula. A single formula may have ext
 | **PBR** | Apply physical surface textures such as metal, stone or bark. Adjust brightness and blending, or use the texture alone. **Pick tiling** lets you point at a wall and set the scale from that distance |
 | **Flora & Fauna** | Grow grass, trees, ferns or coral. Choose creatures, change their density and range, and adjust how strongly luminous animals light nearby surfaces |
 
+| ![Tall green columns and shelves in Sporulating Canopy](docs/images/sporulating-canopy.jpg) | ![Pale ridged loops of Verdigris Reef against a turquoise horizon](docs/images/verdigris-reef.jpg) |
+| :--- | :--- |
+| **Sporulating Canopy** · Follow the columns down through the canopy. | **Verdigris Reef** · Fly under a ribbed arch to find a sheltered view. |
+
+**Make a texture fit a wall.** Fly close enough to see the surface clearly and stop. In **Material → PBR**, select a texture and use **Pick tiling** on the wall. Choose **Pure PBR** to remove the underlying color treatment. Leave **Auto tiling** on to refit the texture as you explore different scales, or turn it off to keep your manual setting.
+
 **Try a reef.** Enable water under **Light → Environment**, then add coral, fish and jellyfish. Dive below the surface and lower the ambient light. The glow on a passing fish and the light it casts on the rock are easiest to see in a narrow channel.
 
 ## Light, weather and water
@@ -116,9 +138,15 @@ The available controls follow the current formula. A single formula may have ext
 - **Dark Mode** lets you take the ambient light down to black. Raise **Twilight** to bring the outline of the cave back. Explore with a flashlight, moving colored lights or **Living light**. Adjust intensity, reach and pulse to suit the room.
 - **Light probes** let you illuminate a passage before entering. In VR walking mode, reach over your shoulder, grip and throw. Set the color, brightness, range and lifetime under **Light → Light probes**.
 
+![Cinder Synapse, with molten orange veins winding around connected spheres](docs/images/cinder-synapse.jpg)
+
+**Try a lighting study in Cinder Synapse.** Save the starting view. Switch on Dark Mode, lower Twilight and turn off moving lights. Sweep the flashlight across the nearest sphere, then send a light probe into a gap beside it. The silhouette makes it easy to see how much of the space is hidden from the first viewpoint.
+
 ## Flight, walking and climbing
 
 **Free flight** is useful for finding an entrance. **Auto Scale** helps you follow it as it narrows. Distance-based speed changes how fast you move near a surface. To return to a particular ledge later, save a position under **Controls → Positions & camera tours**.
+
+**Two ways to slow down.** To change how far from a surface Auto Scale responds, adjust **Controls → Auto Scale distance**. If you like your scale but overshoot the doorway, adjust your flight speed and distance response instead. You can also turn off Auto Scale and use the mouse wheel or the VR grip to set the scale by hand.
 
 Under **Controls → Walk mode & hands**, you can set walking speed, jump height, ascent speed and gravity separately. Grip a surface with a VR hand and pull yourself up. Enable **Climb launch** to push away from it, or try **Arm locomotion** to move by pushing against the ground. In a regular walk, the **Portal tool** links two surfaces. Aim at a broad, clear landing spot for the second shot.
 
@@ -140,6 +168,8 @@ Pick a track, browse folders, shuffle your playlist or add your own Ogg Vorbis a
 
 ## Photos and video
 
+**Quick screenshots on PC.** With the panel open, press **F12** to save the view with its controls to **MyPhotos**. In PC VR, the shortcut captures the left eye, including the panel and pointer. Turn on **Graphics → VR Desktop Mirror** if you also want people at the monitor to see your menu. For a clean image without the controls, use **Recording → Photo**.
+
 **Recording** on PC offers three ways to capture a scene.
 
 | Tool | Good for | How it works |
@@ -149,6 +179,8 @@ Pick a track, browse folders, shuffle your playlist or add your own Ogg Vorbis a
 | **Journey Recording** | A spontaneous flight or an on-screen tutorial | Record your path, changes of scale, scene edits and world switches. Render the path afterward with your choice of quality, camera smoothing, music and ambient sound |
 
 **To record a clean flight**, leave **Hide UI and pause** on, press **Start recording journey** and close the menu. Menu time and idle periods are skipped. Switch it off for a tutorial that shows the interface. Stop the recording, choose the export settings and keep the result open to render another version with **Export again**.
+
+**A repeatable camera move.** In Keyframe Animation, frame an arch and press **Record camera movement**. Move the playhead forward, fly inside, change scale and press the same button again. Beyond the arch, turn back toward it and record a third camera key at a later time. Use **Record settings keyframe** when you only want to capture changes such as lighting. Preview the path before exporting. If it cuts through a wall, add a key in the middle of the opening.
 
 ### Choosing an export
 
@@ -166,6 +198,8 @@ The cost of a view depends on the formula, iteration count and how much fine det
 - Start with a graphics preset. If a heavy scene slows down, adjust **View distance**, shadows and adaptive resolution. On supported GPUs, **DLSS** reconstructs a higher-resolution image and **Variable Rate Shading** can reduce work in parts of the view.
 - In PC VR, check the wrist display while moving. Try a gentler adaptive setting if fine details become noisy. Use the comfort options to adjust turning and movement.
 - **Graphics → UI & themes** changes the panel design and accent color while keeping the controls in the same places.
+
+**Reading the wrist display.** A 90 Hz headset has about 11.1 ms for each frame. At 72 Hz the budget is about 13.9 ms. If a complex interior runs slowly, hold the same view and change one option at a time. Try shadows first, then view distance. VRS can reduce shading work toward the edges of the view. Adaptive resolution changes the number of pixels rendered across the whole view.
 
 ## Standalone Quest
 
