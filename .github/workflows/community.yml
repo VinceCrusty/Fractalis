@@ -21,7 +21,7 @@ jobs:
           CATALOG: ${{ secrets.FRACTALIS_FEED_CONFIG }}
           PUBLISH_KEY: ${{ secrets.FRACTALIS_PUBLISH_KEY }}
         run: |
-          """Publish only the numeric, publicly shared Fractalis views as replaceable assets."""
+          """Publish sealed public Fractalis views as replaceable assets."""
           import hashlib
           import json
           import os
@@ -57,8 +57,8 @@ jobs:
                   # Only the public, unauthenticated asset download follows redirects.
                   opener = build_opener(NoRedirect()) if token or key else build_opener()
                   with opener.open(req, timeout=30) as reply:
-                      raw = reply.read(4_000_001)
-                      if len(raw) > 4_000_000:
+                      raw = reply.read(6_500_001)
+                      if len(raw) > 6_500_000:
                           raise RuntimeError("Unexpected response size")
                       if not token and not key:
                           return raw
@@ -111,14 +111,12 @@ jobs:
               if action != "publish":
                   raise ValueError("Unknown job")
               raw = job["body"].encode("ascii")
-              batch = json.loads(raw)
-              if not 1 <= len(batch) <= 16 or len(raw) > 3_200_000 or hashlib.sha256(raw).hexdigest() != sha:
-                  raise ValueError("Invalid bundle")
-              for index, recipe in batch.items():
-                  if not index.isdecimal() or (int(index)-1)//16 != b or not 0 < len(recipe) <= 196704:
-                      raise ValueError("Invalid world")
-                  if not re.fullmatch(r"[a-zA-Z0-9 @.^~+\-]+", recipe):
-                      raise ValueError("Invalid view encoding")
+              envelope = json.loads(raw)
+              count = job.get("count")
+              if (set(envelope) != {"sealed"} or type(count) is not int or not 1 <= count <= 16
+                      or not re.fullmatch(r"[a-zA-Z0-9+/]+={0,2}", envelope["sealed"])
+                      or len(raw) > 6_400_000 or hashlib.sha256(raw).hexdigest() != sha):
+                  raise ValueError("Invalid sealed bundle")
               if asset and asset["state"] == "starter" and asset["size"] == 0:
                   github(f"/releases/assets/{int(asset['id'])}", method="DELETE")
                   asset = None
@@ -134,7 +132,7 @@ jobs:
               result = rpc("verify", part=b, fingerprint=sha)
               if result["op"] not in ("stored", "changed"):
                   raise RuntimeError("Verification failed")
-              print(f"Verified group {b}, {len(batch)} recipes, {len(raw)} bytes, {result['op']}")
+              print(f"Verified group {b}, {count} views, {len(raw)} bytes, {result['op']}")
 
 
           def main():
