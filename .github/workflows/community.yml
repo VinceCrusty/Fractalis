@@ -22,6 +22,7 @@ jobs:
           PUBLISH_KEY: ${{ secrets.FRACTALIS_PUBLISH_KEY }}
         run: |
           """Publish sealed public Fractalis views as replaceable assets."""
+          import base64
           import hashlib
           import json
           import os
@@ -48,7 +49,7 @@ jobs:
               if key:
                   headers["apikey"] = key
               if isinstance(data, bytes):
-                  headers["Content-Type"] = "application/json"
+                  headers["Content-Type"] = "application/octet-stream" if url.endswith(".bin") else "application/json"
               elif data is not None:
                   data = json.dumps(data).encode()
                   headers["Content-Type"] = "application/json"
@@ -94,16 +95,17 @@ jobs:
                       "body": "World data for the in-app Community gallery. "
                               "Fractalis loads these files automatically. This is not an app installer.",
                       "prerelease": True, "make_latest": "false", "target_commitish": "main"})
-              asset = None
+              companion = f"cards-{b}-{sha}.bin"
+              assets = {}
               if release:
                   rid = int(release["id"])
                   for page in range(1, 11):
                       files = github(f"/releases/{rid}/assets?per_page=100&page={page}")
-                      asset = next((f for f in files if f["name"] == name), None)
-                      if asset or len(files) < 100:
+                      assets.update((f["name"], f) for f in files if f["name"] in (name, companion))
+                      if len(assets) == 2 or len(files) < 100:
                           break
               if action == "remove":
-                  if asset:
+                  for asset in assets.values():
                       github(f"/releases/assets/{int(asset['id'])}", method="DELETE", missing=True)
                   rpc("removed", part=b, fingerprint=sha)
                   print(f"Retired old bundle in group {b}")
@@ -117,18 +119,30 @@ jobs:
                       or not re.fullmatch(r"[a-zA-Z0-9+/]+={0,2}", envelope["sealed"])
                       or len(raw) > 6_400_000 or hashlib.sha256(raw).hexdigest() != sha):
                   raise ValueError("Invalid sealed bundle")
-              if asset and asset["state"] == "starter" and asset["size"] == 0:
-                  github(f"/releases/assets/{int(asset['id'])}", method="DELETE")
-                  asset = None
-              if not asset:
-                  request(f"https://uploads.github.com/repos/{REPO}/releases/{rid}/assets?name={name}",
-                          data=raw, token=os.environ["GH_TOKEN"])
-              for delay in (1, 3, 10, 25):
-                  time.sleep(delay)
-                  if request(f"{ROOT}/{tag}/{name}", missing=True) == raw:
-                      break
-              else:
+              def upload(filename, payload):
+                  asset = assets.get(filename)
+                  if asset and asset["state"] == "starter" and asset["size"] == 0:
+                      github(f"/releases/assets/{int(asset['id'])}", method="DELETE")
+                      asset = None
+                  if not asset:
+                      request(f"https://uploads.github.com/repos/{REPO}/releases/{rid}/assets?name={filename}",
+                              data=payload, token=os.environ["GH_TOKEN"])
+                  for delay in (1, 3, 10, 25):
+                      time.sleep(delay)
+                      if request(f"{ROOT}/{tag}/{filename}", missing=True) == payload:
+                          return
                   raise RuntimeError("Asset unreadable, keeping the previous version")
+
+              upload(name, raw)
+              direct = rpc("delivery", part=b, fingerprint=sha)
+              if direct["op"] == "changed":
+                  return
+              if direct["op"] != "delivery":
+                  raise RuntimeError("Missing sealed delivery data")
+              binary = base64.b64decode(direct["body"], validate=True)
+              if not 64 <= len(binary) <= 4_200_000 or hashlib.sha256(binary).hexdigest() != direct["sha"]:
+                  raise ValueError("Invalid delivery data")
+              upload(companion, binary)
               result = rpc("verify", part=b, fingerprint=sha)
               if result["op"] not in ("stored", "changed"):
                   raise RuntimeError("Verification failed")
