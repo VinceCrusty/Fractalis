@@ -1,0 +1,152 @@
+name: Publish community world packs
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '23 */3 * * *'
+permissions:
+  contents: write
+concurrency:
+  group: community-release
+  cancel-in-progress: false
+jobs:
+  publish:
+    if: github.repository_id == '1500399648' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - name: Verify and publish public views
+        shell: python
+        env:
+          GH_TOKEN: ${{ github.token }}
+          CATALOG: ${{ secrets.FRACTALIS_FEED_CONFIG }}
+          PUBLISH_KEY: ${{ secrets.FRACTALIS_PUBLISH_KEY }}
+        run: |
+          """Publish only the numeric, publicly shared Fractalis views as replaceable assets."""
+          import hashlib
+          import json
+          import os
+          import re
+          import time
+          from urllib.error import HTTPError
+          from urllib.request import build_opener, HTTPRedirectHandler, Request
+
+
+          REPO = "VinceCrusty/Fractalis"
+          ROOT = f"https://github.com/{REPO}/releases/download"
+          API = f"https://api.github.com/repos/{REPO}"
+
+
+          class NoRedirect(HTTPRedirectHandler):
+              def redirect_request(self, *args):
+                  return None
+
+
+          def request(url, data=None, method=None, token=None, key=None, missing=False):
+              headers = {"User-Agent": "Fractalis-world-packager"}
+              if token:
+                  headers["Authorization"] = "Bearer " + token
+              if key:
+                  headers["apikey"] = key
+              if isinstance(data, bytes):
+                  headers["Content-Type"] = "application/json"
+              elif data is not None:
+                  data = json.dumps(data).encode()
+                  headers["Content-Type"] = "application/json"
+              req = Request(url, data=data, method=method, headers=headers)
+              try:
+                  # Only the public, unauthenticated asset download follows redirects.
+                  opener = build_opener(NoRedirect()) if token or key else build_opener()
+                  with opener.open(req, timeout=30) as reply:
+                      raw = reply.read(4_000_001)
+                      if len(raw) > 4_000_000:
+                          raise RuntimeError("Unexpected response size")
+                      if not token and not key:
+                          return raw
+                      return json.loads(raw) if raw else None
+              except HTTPError as exc:
+                  if missing and exc.code == 404:
+                      return None
+                  raise RuntimeError(f"Archive HTTP {exc.code}") from None
+
+
+          def github(path, **args):
+              return request(API + path, token=os.environ["GH_TOKEN"], **args)
+
+
+          def rpc(action, **args):
+              host, key = os.environ["CATALOG"].splitlines()
+              if not re.fullmatch(r"https://[a-z0-9]+\.supabase\.co", host):
+                  raise ValueError("Invalid catalog host")
+              return request(host + "/rest/v1/rpc/fractalis_publish", key=key,
+                             data=dict(operation=action, worker=os.environ["PUBLISH_KEY"], **args))
+
+
+          def process(job):
+              b, sha, action = job["part"], job["sha"], job["op"]
+              if type(b) is not int or not 0 <= b < 134217727 or not re.fullmatch("[0-9a-f]{64}", sha):
+                  raise ValueError("Unexpected asset identity")
+              tag = f"community-{1 + b // 256}"
+              name = f"worlds-{b}-{sha}.json"
+              release = github("/releases/tags/" + tag, missing=True)
+              if release is None and action == "publish":
+                  release = github("/releases", data={
+                      "tag_name": tag, "name": f"Community worlds · Volume {1 + b // 256}",
+                      "body": "World data for the in-app Community gallery. "
+                              "Fractalis loads these files automatically. This is not an app installer.",
+                      "prerelease": True, "make_latest": "false", "target_commitish": "main"})
+              asset = None
+              if release:
+                  rid = int(release["id"])
+                  for page in range(1, 11):
+                      files = github(f"/releases/{rid}/assets?per_page=100&page={page}")
+                      asset = next((f for f in files if f["name"] == name), None)
+                      if asset or len(files) < 100:
+                          break
+              if action == "remove":
+                  if asset:
+                      github(f"/releases/assets/{int(asset['id'])}", method="DELETE", missing=True)
+                  rpc("removed", part=b, fingerprint=sha)
+                  print(f"Retired old bundle in group {b}")
+                  return
+              if action != "publish":
+                  raise ValueError("Unknown job")
+              raw = job["body"].encode("ascii")
+              batch = json.loads(raw)
+              if not 1 <= len(batch) <= 16 or len(raw) > 3_200_000 or hashlib.sha256(raw).hexdigest() != sha:
+                  raise ValueError("Invalid bundle")
+              for index, recipe in batch.items():
+                  if not index.isdecimal() or (int(index)-1)//16 != b or not 0 < len(recipe) <= 196704:
+                      raise ValueError("Invalid world")
+                  if not re.fullmatch(r"[a-zA-Z0-9 @.^~+\-]+", recipe):
+                      raise ValueError("Invalid view encoding")
+              if asset and asset["state"] == "starter" and asset["size"] == 0:
+                  github(f"/releases/assets/{int(asset['id'])}", method="DELETE")
+                  asset = None
+              if not asset:
+                  request(f"https://uploads.github.com/repos/{REPO}/releases/{rid}/assets?name={name}",
+                          data=raw, token=os.environ["GH_TOKEN"])
+              for delay in (1, 3, 10, 25):
+                  time.sleep(delay)
+                  if request(f"{ROOT}/{tag}/{name}", missing=True) == raw:
+                      break
+              else:
+                  raise RuntimeError("Asset unreadable, keeping the previous version")
+              result = rpc("verify", part=b, fingerprint=sha)
+              if result["op"] not in ("stored", "changed"):
+                  raise RuntimeError("Verification failed")
+              print(f"Verified group {b}, {len(batch)} recipes, {len(raw)} bytes, {result['op']}")
+
+
+          def main():
+              for _ in range(40):
+                  item = rpc("next")
+                  if item["op"] == "idle":
+                      print("Community is up to date")
+                      return
+                  if item["op"] != "again":
+                      process(item)
+              print("Continuing at next scheduled run")
+
+
+          if __name__ == "__main__":
+              main()
