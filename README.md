@@ -13,38 +13,184 @@ Fly into a cavern and pick a tiny gap in the rock. **Auto Scale** shrinks you as
 > **Free at launch · First public build coming soon**  
 > Look for your platform under **Assets** on the [Releases page](https://github.com/VinceCrusty/Fractalis/releases). Fractalis loads **Community worlds** packs automatically. Neither those packs nor GitHub’s “Source code” archives install the app.
 
-## Explore
+[First flight](#first-flight) · [Worlds](#worlds-and-collections) · [Generator](#generating-a-world) · [Evolution](#fractal-evolution) · [Editing](#editing-the-fractal) · [Materials](#materials-and-wildlife) · [Lighting](#light-weather-and-water) · [Movement](#flight-walking-and-climbing) · [Sound](#music-and-sound) · [Recording](#photos-and-video) · [Quest](#standalone-quest) · [Community](#community)
 
-- Browse hundreds of worlds by collection, search by name, mark favorites and save your own viewpoints in **My Worlds**. Try **Find Interior** for a way inside a structure.
-- Fly, walk, jump, climb with your hands or place linked portals. Follow a Flight or Walk Journey, tackle a platform course or try Survival.
-- Explore 2D fractals, 2.5D landscapes, 3D worlds and rotating slices of 4D shapes. Travel from Mandelbulbs and Mandelboxes to Kleinian labyrinths, branching trees and strange attractors.
+## First flight
 
-## Create
+Fractalis runs on **Windows desktop**, in **PC VR through OpenXR**, and in a separate **standalone Meta Quest 3** edition. This guide follows the PC menus. The [Quest section](#standalone-quest) covers the different ways to fly, render and save a view on the headset.
 
-- **Generator** builds worlds from seeds. Keep a favorite formula and generate new variations, or try Random Formula. **Fractal Evolution** lets you select parents, combine their traits and mutate the results.
-- **Fractal** lets you tune individual blocks in a four-part hybrid, warp, morph, animate and sculpt geometry. Combine objects and terrain in **Scene Composer**, grow branching structures in **Structure Lab** or generate entire cities with **Architecture**.
-- **Materials** include classic palettes, multicolor patterns, distance gradients, procedural surfaces and PBR textures. Import your own textures, adjust tiling and save combinations in **My Materials**.
-- **Light and weather** bring moving sunlight, shadows, glowing skies, panoramic backgrounds, fog, rain, snow, water, waterfalls and lava. Explore after dark with a flashlight, moving lights and throwable light probes.
-- Add plants, coral, birds, insects and schools of fish. Mix ambient sounds with your own music or generate a soundtrack and let the scene react to it.
+1. Open **Worlds → 3D Worlds**. Try **Palladium Labyrinth** for a trip inside a structure. The magnifying glass in the title bar searches worlds and settings.
+2. Open the **…** menu on a supported world and choose **Find interior**. The app searches for an opening with room for the camera and adjusts your scale. Try **Find another** in Controls for a different starting point.
+3. Switch on **Auto Scale** and fly toward a small opening. Watch the features around its rim grow into structures large enough to fly through. Stop moving to inspect the details.
+4. Open **Light → Sun orbit** and let the shadows move across the walls. For a completely different view, try **Dark Mode** and throw a light probe into the next chamber.
+5. Choose **My Worlds → Save current world**. This saves the scene and your viewpoint, so you can return to the same opening.
 
-## Capture on PC
+### Default PC controls
 
-Take photos, animate with keyframes or record a **Journey** as you explore. Render it later at a separate quality setting with camera smoothing, music and environmental audio. Export MP4 at 30 or 60 fps in landscape, portrait, stereoscopic side-by-side or **VR180 3D up to 8K** on supported hardware.
+| Action | Desktop | PC VR with right-handed controls |
+| --- | --- | --- |
+| Move | W, A, S, D. Space and Ctrl change height in flight | Left stick for head-relative movement, or point the right controller and squeeze its trigger |
+| Look around | Drag with the right mouse button | Look around naturally. Turn with the right stick |
+| Speed up | Hold Shift | While moving with the left stick, squeeze the right trigger for up to 4× speed |
+| Change scale | Scroll over the feature you want to explore | Hold the right grip and move the right stick up or down |
+| Toggle Auto Scale | Y | Y on the left controller |
+| Find your bindings | F1 or **Controls → Keyboard bindings** | **Controls → Controller bindings** |
 
-## Platforms
+On desktop, drag with the left mouse button to orbit and the middle button to pan. Tab or Esc shows or hides the panel. **Controls → Set Quick Buttons** lets you pin two frequently used switches or leave them on automatic. Bind a second action to a long press, switch the pointer hand, or display the labeled controllers in VR.
 
-| Platform | Highlights |
+## Worlds and collections
+
+Browse hundreds of examples grouped by structure, pick a collection, or page through **All 3D Worlds**. Mark a favorite to keep a shortcut. Save a copy in **My Worlds** to keep your own camera, lighting and edits.
+
+- **3D worlds** include Mandelbulbs, Mandelboxes, Pseudo-Kleinian caverns, quaternion shapes, folded solids, branching structures, strange attractors and hybrids. Try the **Living Realms** collection for worlds that change as you travel.
+- **2D and relief** let you explore a pattern as a flat image or see it rise into a landscape. In Scene Composer, a relief can even become a floating island.
+- **Higher dimensions** appear as slices through selected 4D formulas. Change the slice or rotate it through another plane to reveal parts of the shape that were outside your view.
+- **My Worlds** gives each saved view its own card. Use **…** to rename, update, share or remove it. Choose **Generate** on a compatible card to create a relative of that particular world.
+- **Import on PC** opens saved Fractalis worlds (`.fworld`) and supported Mandelbulber scenes (`.fract`) with Ctrl+O. Formula and renderer support varies between scenes.
+
+## Generating a world
+
+| What you want to keep | Where to start | What changes |
+| --- | --- | --- |
+| A reproducible starting point | **Generator → Generate from seed** | A number drives the choices for the selected generator and source |
+| The overall character of the current world | **Mutate this world** | Adjust **Mutation strength** for small changes or a bigger departure |
+| A particular formula or hybrid | **… → Generate** on its world card | Explore new variations based on the selected recipe |
+| A collection you already like | Select **All 3D Worlds**, **Full gallery** or **My Worlds** as the source | Draw from the 3D catalog, include 2D and relief, or use your own saved worlds |
+| A new mathematical starting point | **Random formula**, **Experimental IFS** or **Equation Lab** | Try different formula combinations, repeated transformations, or reroll individual X, Y and Z expressions |
+
+A seed is useful for repeating an experiment with the same settings. Save the **world** if you also want to preserve manual changes and the exact view you found.
+
+### Scene Composer and Architecture
+
+**Scene Composer** separates the ground, centerpiece and surroundings. Try **The Hanging Citadel**, then change the ground to **Silk dunes** or **Basalt coast**. Use **Centerpiece → From Worlds** to bring in a gallery favorite or one of your saved scenes. Adjust the center size and height independently of the surrounding forms. **Frame center** takes you back to the main object.
+
+**Architecture** generates spaces you can enter. Pick a library, cathedral, machine hall or alien ruin, then choose **New variation** to keep the building type. **Random building** changes the type as well. Use **From seed** to revisit a layout.
+
+## Fractal Evolution
+
+Open **Generator → Fractal Evolution → Start Discover** to search for new shapes by changing the calculation repeated inside the fractal. A program might fold space, swap two axes, apply a scaling rule and feed the result into the next iteration. The GPU tests candidates locally and presents a shortlist you can open, explore and edit.
+
+| Mode | How to use it |
 | --- | --- |
-| Windows desktop | Mouse and keyboard navigation, orbit controls, customizable bindings and interface themes |
-| PC VR · OpenXR | Tracked controllers, compatible hand tracking, left-handed controls, comfort settings and a wrist performance display |
-| Standalone Meta Quest 3 | A headset-native subset with stereo flight preview, hand gestures and a gallery of progressively rendered 360° views |
+| **Discover** | Start with a batch of short programs and open a promising result |
+| **Mutate** | Change one step. Select a line under **Program** to keep the search focused on it |
+| **Evolve** | Start with the current find and any compatible parents. Grow descendants over six generations |
+| **Breed** | Combine two different Evolution programs in A and B, or pair a compatible DEC field with a 3D world |
+| **Novelty Search** | Favor shapes that differ from gallery samples and recent finds |
+| **Wild Mode** | Try longer programs with stronger feedback. Some are demanding to render |
+| **Deep Search** | Keep searching until you choose **Stop and review**. Checkpoints retain up to 30 finds |
 
-Performance depends on the formula, scale and GPU. PC options include adaptive resolution, DLSS and variable rate shading on supported hardware. The Quest catalog and rendering features differ from PC.
+**Why does nothing move when I press Set parent?** A, B and C are saved slots. Open a result and press **Set parent A**, then open a different result and set **B**. Run **Breed** to see their offspring. Add a third candidate in **C** for **Evolve**. The slots survive a restart.
 
-## Share a world
+Prefer to pick the next generation yourself? **Survival Mode** presents nine candidates. Choose the ones worth keeping, grow another generation and revisit the lineage in **Family tree**. For more specific structures, open **Structure Lab** and search a family of sphere constructions or try **Search all families**.
 
-Browse **Worlds → 3D Worlds → Community** as a guest. Sign in to share a saved view from **My Worlds → Share**, vote, message creators or submit a formula for review.
+## Editing the fractal
 
-Shared worlds are public. When you share a world, other players can see the saved camera, scene settings and preview image, including any custom artwork visible in it. The service compresses and encrypts the packs stored on GitHub. Anyone browsing Community can still open the shared views. Older posts without an image get a local preview. Messages and formula reviews stay out of the packs. You can withdraw a post under **Mine**, though others may already have saved a copy.
+The available controls follow the current formula. A single formula may have extensive **Shape** controls without offering a hybrid block editor.
 
-Share discoveries in [Discussions](https://github.com/VinceCrusty/Fractalis/discussions). For [bug reports](https://github.com/VinceCrusty/Fractalis/issues/new), include the version, platform, world or seed, and steps to reproduce it. Please remove personal information from screenshots and logs.
+- **Shape** changes the geometry. Iterations determine how often the rule runs. Power, fold limits, Julia constants, offsets and rotations change what happens during each pass. Use the small **− / +** buttons for fine adjustments.
+- **Formula** exposes the individual steps of compatible hybrids. Select a block to see its parameters. A rotation inside the repeated calculation can turn a straight passage into a spiral.
+- **World Layout** controls repetition and mirroring for supported worlds. Compare a single structure with a repeating field.
+- **Sculpt** lets you work on a miniature in VR. Hold the model in one hand and position a **Slice** or **Fold** with the other. On desktop, set the axes and values directly.
+- **Animation** moves the shape while you explore. Try rotation, morphing and **Formula speed** on an animated world. Use [Recording](#photos-and-video) to plan a camera move or make a movie.
+
+## Materials and wildlife
+
+**Material** has five tabs. Try the same view in each one to see how much of a landscape comes from its surface.
+
+| Tab | What you can do |
+| --- | --- |
+| **Classic** | Start with a palette, use multicolor patterns or open **Distance colors** to make a custom gradient. Try **Earth to Canopy** to move from brown to green with distance |
+| **Procedural** | Open **Edit procedural** to alter the pattern itself. Try glowing lava seams with the sun turned down |
+| **My materials** | Save the current combination, apply it in another world, or update, rename and delete saved looks |
+| **PBR** | Apply physical surface textures such as metal, stone or bark. Adjust brightness and blending, or use the texture alone. **Pick tiling** lets you point at a wall and set the scale from that distance |
+| **Flora & Fauna** | Grow grass, trees, ferns or coral. Choose creatures, change their density and range, and adjust how strongly luminous animals light nearby surfaces |
+
+**Try a reef.** Enable water under **Light → Environment**, then add coral, fish and jellyfish. Dive below the surface and lower the ambient light. The glow on a passing fish and the light it casts on the rock are easiest to see in a narrow channel.
+
+## Light, weather and water
+
+- **Lighting presets** give you a starting point. Change the sun direction, exposure and color, then enable **Sun orbit** to move the sun. Shadow quality is adjustable in Graphics.
+- **Background Glow** colors the space behind the fractal. **Skyboxes** puts a panorama around it. To add your own on PC, place a 2:1 equirectangular JPG or PNG in `%LOCALAPPDATA%\Fractalis\Skybox`.
+- **Environment** combines fog, rain, snow, wind, water, lava and waterfalls. Set the surface level from your current view. Adjust wave height and underwater visibility, then compare **Blackwater**, **Toxic sea** and **Storm**.
+- **Dark Mode** lets you take the ambient light down to black. Raise **Twilight** to bring the outline of the cave back. Explore with a flashlight, moving colored lights or **Living light**. Adjust intensity, reach and pulse to suit the room.
+- **Light probes** let you illuminate a passage before entering. In VR walking mode, reach over your shoulder, grip and throw. Set the color, brightness, range and lifetime under **Light → Light probes**.
+
+## Flight, walking and climbing
+
+**Free flight** is useful for finding an entrance. **Auto Scale** helps you follow it as it narrows. Distance-based speed changes how fast you move near a surface. To return to a particular ledge later, save a position under **Controls → Positions & camera tours**.
+
+Under **Controls → Walk mode & hands**, you can set walking speed, jump height, ascent speed and gravity separately. Grip a surface with a VR hand and pull yourself up. Enable **Climb launch** to push away from it, or try **Arm locomotion** to move by pushing against the ground. In a regular walk, the **Portal tool** links two surfaces. Aim at a broad, clear landing spot for the second shot.
+
+### Three routes to try
+
+| Under Worlds → 3D Worlds | What to expect |
+| --- | --- |
+| **Flight Journey** | Fly through changing regions, from wide chambers to intricate folds. Adjust biome size and transition width to change the pace |
+| **Walk Journey** | Follow bridges through eight realms. The route shrinks to a fraction of its original scale and grows again |
+| **Walk Journey → Jump Run** | Cross a course of 80 jumps. Try a new layout when you know the original route |
+
+**PC VR options.** Choose gloves or luminous Astral hands. With a compatible OpenXR runtime, **Controls → Hand tracking** lets you pinch to select menu items and close a hand around a surface to climb. Turn your wrist toward you to check frame rate and frame time.
+
+## Music and sound
+
+Pick a track, browse folders, shuffle your playlist or add your own Ogg Vorbis and MP3 files. **Music → Music generator** creates a continuous ambient soundtrack. **Audio reaction** lets the scene respond to the music.
+
+**Environment** has its own volume control for waves, surf, rain, wind and bubbling lava. Toggle **Underwater muffling** and cross the waterline to hear the difference.
+
+## Photos and video
+
+**Recording** on PC offers three ways to capture a scene.
+
+| Tool | Good for | How it works |
+| --- | --- | --- |
+| **Photo** | A print, wallpaper or a view to revisit in VR | Frame a perspective shot or a 360° panorama. Use supersampling or **Ray light** on supported scenes for softer shadows and indirect light |
+| **Keyframe Animation** | A planned camera move or time-lapse | Set a key at 0 seconds, move to a new viewpoint at 5 seconds and record the next key. Preview the transition and edit individual keys. Keyframe exports are silent |
+| **Journey Recording** | A spontaneous flight or an on-screen tutorial | Record your path, changes of scale, scene edits and world switches. Render the path afterward with your choice of quality, camera smoothing, music and ambient sound |
+
+**To record a clean flight**, leave **Hide UI and pause** on, press **Start recording journey** and close the menu. Menu time and idle periods are skipped. Switch it off for a tutorial that shows the interface. Stop the recording, choose the export settings and keep the result open to render another version with **Export again**.
+
+### Choosing an export
+
+- **Flat MP4** supports landscape or portrait, 720p through 2160p, and 30 or 60 fps. Choose rendering detail separately from the LOW, NORMAL and BEST encoding presets. You can fly at a modest quality setting and render the same trip at Cinematic quality.
+- **Half SBS and Full SBS** give a stereoscopic view on a virtual cinema screen. Choose side-by-side, left eye first, in your player.
+- **VR180 3D** renders a forward hemisphere at 4K or 8K. You can turn your head during playback while the recorded camera carries you along the route.
+- **360° photos** let you look in any direction from one fixed point. Use **View last 360°** to check the result.
+
+Video export requires compatible encoding hardware and tools. The app can download the video tools when you first need them. Higher resolutions and stereo rendering take longer and need more graphics memory. Photos and movies go into **MyPhotos** and **MyVideos**.
+
+## Graphics and comfort
+
+The cost of a view depends on the formula, iteration count and how much fine detail fills the screen. A tiny fold seen up close can take more GPU time than a whole skyline.
+
+- Start with a graphics preset. If a heavy scene slows down, adjust **View distance**, shadows and adaptive resolution. On supported GPUs, **DLSS** reconstructs a higher-resolution image and **Variable Rate Shading** can reduce work in parts of the view.
+- In PC VR, check the wrist display while moving. Try a gentler adaptive setting if fine details become noisy. Use the comfort options to adjust turning and movement.
+- **Graphics → UI & themes** changes the panel design and accent color while keeping the controls in the same places.
+
+## Standalone Quest
+
+The Meta Quest 3 edition runs on the headset. Fly in a real-time stereo preview, then hold a viewpoint while a more detailed 360° panorama fills in. Turn your head to inspect the scene as it renders. The headset shows worlds supported by its installed renderer.
+
+- Open the panel with left Menu or X. Navigate with a stick and A, point and squeeze the trigger, or use supported hand gestures.
+- **Gallery** takes the place of PC Recording. **Save panorama** stores a stereo view on the headset. Open **Saved views → View in 360°** to revisit it.
+- Try **Light → Place lights** to position lights in a panorama. Move a luminous ring, aim a beam at a surface and watch it bounce.
+- Under **Gallery → While rendering**, choose **Companions** or **Star Garden**. You can also launch **Fractal Rush** directly from Gallery.
+
+## Community
+
+Open **Worlds → 3D Worlds → Community** to browse as a guest. Search by title, preset or formula, then choose **Explore this view** to open the saved scene. Where available, the card shows the exact preview the creator saved. Older posts without a picture get a local preview.
+
+**To share your own discovery**
+
+1. Save your view in **My Worlds**. Check the picture and give it a name other people can find.
+2. Open **Sign in / Join** in Community. Pick a unique password. The entry is visible on the display, so pause any screen sharing first.
+3. Choose **Share** on the saved card. You can have up to 50 shared worlds at once. Withdraw a post under **Mine**.
+4. Rate a favorite, open **Send message** on a creator’s post, or use **Inbox / Submit Formula** to send a mathematical idea for review.
+
+**What becomes public?** Sharing publishes the world settings, viewpoint and preview, including any artwork visible in the image. Your original texture and skybox files stay on your device, so another person’s live view may differ. The app checks the live listing, downloads published world data from GitHub and caches it locally. A repeat visit can reuse the saved picture and scene. Withdrawing a post cannot recall copies already saved by other people. Messages and formula submissions stay out of public downloads.
+
+**Message limits.** Each account can send 10 messages or submissions per minute and 100 in a rolling 24 hours, including at most 10 formula submissions. Each message must fit both limits of 1,000 characters and 1,024 UTF-8 bytes. Formulas can use up to 8 KiB. Each two-person conversation keeps its latest 1,000 messages in both directions combined.
+
+## Help and feedback
+
+Share a discovery in [Discussions](https://github.com/VinceCrusty/Fractalis/discussions) or [report a bug](https://github.com/VinceCrusty/Fractalis/issues/new). Include your platform, app version, world or seed, and the steps that reproduce the problem. Remove personal information from screenshots and logs.
