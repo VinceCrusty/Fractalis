@@ -45,6 +45,6 @@ Performance depends on the formula, scale and GPU. PC options include adaptive r
 
 Browse **Worlds → 3D Worlds → Community** as a guest. Sign in to share a saved view from **My Worlds → Share**, vote, message creators or submit a formula for review.
 
-Shared worlds are public. The community service publishes scene settings and the saved camera in downloadable packs. Your device draws the preview. Messages and review submissions stay out of the packs. You can withdraw a post under **Mine**, though others may already have saved a copy.
+Shared worlds are public. When you share a world, other players can see the saved camera, scene settings and preview image, including any custom artwork visible in it. The service compresses and encrypts the packs stored on GitHub. Anyone browsing Community can still open the shared views. Older posts without an image get a local preview. Messages and formula reviews stay out of the packs. You can withdraw a post under **Mine**, though others may already have saved a copy.
 
 Share discoveries in [Discussions](https://github.com/VinceCrusty/Fractalis/discussions). For [bug reports](https://github.com/VinceCrusty/Fractalis/issues/new), include the version, platform, world or seed, and steps to reproduce it. Please remove personal information from screenshots and logs.
