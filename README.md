@@ -135,6 +135,7 @@ The available controls follow the current formula. A single formula may have ext
 - **Lighting presets** give you a starting point. Change the sun direction, exposure and color, then enable **Sun orbit** to move the sun. Shadow quality is adjustable in Graphics.
 - **Background Glow** colors the space behind the fractal. **Skyboxes** puts a panorama around it. To add your own on PC, place a 2:1 equirectangular JPG or PNG in `%LOCALAPPDATA%\Fractalis\Skybox`.
 - **Environment** combines fog, rain, snow, wind, water, lava and waterfalls. Set the surface level from your current view. Adjust wave height and underwater visibility, then compare **Blackwater**, **Toxic sea** and **Storm**.
+- **Diving on PC.** Choose **Light → Environment → Water**. Watch small bubbles rise past you as you dive. Switch on **Underwater distortion** for a subtle shimmer. You can turn either effect off independently. Bubbles start on and distortion starts off.
 - **Dark Mode** lets you take the ambient light down to black. Raise **Twilight** to bring the outline of the cave back. Explore with a flashlight, moving colored lights or **Living light**. Adjust intensity, reach and pulse to suit the room.
 - **Light probes** let you illuminate a passage before entering. In VR walking mode, reach over your shoulder, grip and throw. Set the color, brightness, range and lifetime under **Light → Light probes**.
 
