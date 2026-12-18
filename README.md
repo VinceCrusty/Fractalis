@@ -8,7 +8,7 @@
 
 </div>
 
-![Soft Mandelbox Torus, a blue interior of nested, ribbed arches](docs/images/soft-mandelbox-torus.jpg)
+<a href="docs/images/soft-mandelbox-torus.jpg"><img src="docs/images/soft-mandelbox-torus.jpg" width="520" alt="Soft Mandelbox Torus, a blue interior of nested, ribbed arches"></a>
 
 *Inside **Soft Mandelbox Torus**. Find any of the scenes pictured here by typing its name into the search box on PC.*
 
@@ -17,7 +17,7 @@ Fly into a cavern and pick a tiny gap in the rock. **Auto Scale** shrinks you as
 > **Free at launch · First public build coming soon**  
 > Look for your platform under **Assets** on the [Releases page](https://github.com/VinceCrusty/Fractalis/releases). Fractalis loads **Community worlds** packs automatically. Neither those packs nor GitHub’s “Source code” archives install the app.
 
-[First flight](#first-flight) · [Worlds](#worlds-and-collections) · [Generator](#generating-a-world) · [Evolution](#fractal-evolution) · [Editing](#editing-the-fractal) · [Materials](#materials-and-wildlife) · [Lighting](#light-weather-and-water) · [Movement](#flight-walking-and-climbing) · [Sound](#music-and-sound) · [Recording](#photos-and-video) · [Quest](#standalone-quest) · [Community](#community)
+[First flight](#first-flight) · [Worlds](#worlds-and-collections) · [Generator](#generating-a-world) · [Evolution](#fractal-evolution) · [2D exploration](#2d-deep-zoom-and-3d-exploration) · [Planets](#planets-and-moons) · [Editing](#editing-the-fractal) · [Materials](#materials-and-wildlife) · [Lighting](#light-weather-and-water) · [Movement](#flight-walking-and-climbing) · [Sound](#music-and-sound) · [Recording](#photos-and-video) · [Quest](#standalone-quest) · [Community](#community)
 
 ## First flight
 
@@ -47,14 +47,30 @@ On desktop, drag with the left mouse button to orbit and the middle button to pa
 Browse hundreds of examples grouped by structure, pick a collection, or page through **All 3D Worlds**. Mark a favorite to keep a shortcut. Save a copy in **My Worlds** to keep your own camera, lighting and edits.
 
 - **3D worlds** include Mandelbulbs, Mandelboxes, Pseudo-Kleinian caverns, quaternion shapes, folded solids, branching structures, strange attractors and hybrids. Try the **Living Realms** collection for worlds that change as you travel.
-- **2D and relief** let you explore a pattern as a flat image or see it rise into a landscape. In Scene Composer, a relief can even become a floating island.
+- **2D and 2½D** include classic escape-time sets and relief views. Some 2D worlds can also open a separate, freely flyable 3D interpretation of the current view.
 - **Higher dimensions** appear as slices through selected 4D formulas. Change the slice or rotate it through another plane to reveal parts of the shape that were outside your view.
 - **My Worlds** gives each saved view its own card. Use **…** to rename, update, share or remove it. Choose **Generate** on a compatible card to create a relative of that particular world.
 - **Import on PC** opens saved Fractalis worlds (`.fworld`) and supported Mandelbulber scenes (`.fract`) with Ctrl+O. Formula and renderer support varies between scenes.
 
-| [![Basalt Constellation, an orange lattice suspended in a star field](docs/images/basalt-constellation.jpg)](docs/images/basalt-constellation.jpg) | [![The Seahorse Coast, a 2D Mandelbrot zoom with dark coves and glowing filaments](docs/images/seahorse-coast.jpg)](docs/images/seahorse-coast.jpg) |
+| <a href="docs/images/basalt-constellation.jpg"><img src="docs/images/basalt-constellation.jpg" width="285" alt="Basalt Constellation, an orange lattice suspended in a star field"></a> | <a href="docs/images/seahorse-coast.jpg"><img src="docs/images/seahorse-coast.jpg" width="285" alt="The Seahorse Coast, a 2D Mandelbrot zoom with dark coves and glowing filaments"></a> |
 | :--- | :--- |
 | **Basalt Constellation** · In 3D, fly toward one of the larger openings, then turn around and look back through the lattice. | **Mandelbrot · The Seahorse Coast** · In 2D, follow one glowing filament until it splits. Zoom around the split to find the next spiral. |
+
+### 2D deep zoom and 3D exploration
+
+Explore Mandelbrot, Julia, Burning Ship, Tricorn and higher-power variants. The **Shape** controls let you tune iteration limits, switch the coloring style and adjust the palette. Try the same filament with the smooth escape-time palette and an orbit-trap style. One shows how long a point takes to escape, while the other brings out patterns in the path that point took.
+
+On PC, hold the left mouse button to zoom in and the middle button to zoom out over the part you want to inspect. In PC VR, the 2D world fills your field of view, so you can turn your head to look around without aiming at a floating monitor. The renderer reuses a shared image for both eyes as you look around and switches to perturbation at deeper magnifications to keep nearby points distinct. **2D VR detail** controls the trade-off between sharpness and GPU cost.
+
+Open **Fractal → Shape → Explore in 3D** to fly through one of three experimental interpretations of the current 2D view.
+
+| Mode | What you can explore |
+| --- | --- |
+| **Relief · Hollow Reefs** | Perforated rock, arches and caves shaped by the orbit data |
+| **Volumetric · Julia** | A quaternion Julia slice whose geometry and surface color draw on the current view |
+| **Infinite Descent** | A twisting passage with side galleries and the 2D orbit pattern running through its walls |
+
+**Return to 2D** restores the original zoom and viewpoint. These three modes are live previews. When you save a world or record a Journey, the scene is stored as the underlying 2D world.
 
 ## Generating a world
 
@@ -76,6 +92,15 @@ A seed is useful for repeating an experiment with the same settings. Save the **
 
 **Architecture** generates spaces you can enter. Pick a library, cathedral, machine hall or alien ruin, then choose **New variation** to keep the building type. **Random building** changes the type as well. Use **From seed** to revisit a layout.
 
+### What each experimental generator changes
+
+- **Random formula** varies the mathematical recipe. Compare it with **Generate** on a world card, which starts from that world's formula or combination.
+- **Experimental IFS** combines repeated transforms such as folding, scaling and rotation. A small change to a transform can change how branches connect or where openings appear.
+- **Equation Lab** builds recursive expressions for the X, Y and Z coordinates. Reroll one axis to see its effect on the shape, then keep the coordinates you like.
+- **Architecture** includes impossible stairways, temples, space stations and megacities. Use **Edit shape** to adjust features such as window rows, bridges, pillars and recursive inlays on compatible buildings.
+
+Record a seed with its generator and source settings when you want to reproduce the starting point. Use **Save current world** after hand-editing the result.
+
 ## Fractal Evolution
 
 Open **Generator → Fractal Evolution → Start Discover** to search for new shapes by changing the calculation repeated inside the fractal. A program might fold space, swap two axes, apply a scaling rule and feed the result into the next iteration. The GPU tests candidates locally and presents a shortlist you can open, explore and edit.
@@ -96,6 +121,16 @@ Open **Generator → Fractal Evolution → Start Discover** to search for new sh
 
 Prefer to pick the next generation yourself? **Survival Mode** presents nine candidates. Choose the ones worth keeping, grow another generation and revisit the lineage in **Family tree**. For more specific structures, open **Structure Lab** and search a family of sphere constructions or try **Search all families**.
 
+## Planets and moons
+
+On PC, open the **Planet** panel in **Worlds** to generate a planet from a seed. Start in orbit, fly toward the surface and continue down to the trees. The approach gradually aligns the camera toward the local horizon. On foot, gravity points toward the center of the planet, so the ground stays beneath you wherever you land.
+
+- **Terrain and biomes** include ridges, valleys, water, caves and forests. Tree and grass density can be tuned separately. Use the same seed to revisit the same terrain.
+- **Ocean and caves** share the planet's terrain. Dive to explore reefs, submerged passages and bioluminescent life. Try Dark Mode near luminous cave crystals to see the light they cast on nearby rock.
+- **Day and night** follow the direction of the sun. Let the planet turn and watch the shadow line travel across the terrain.
+- **Moons** can be approached and landed on. Explore craters and caves, or try a longer jump in lower gravity and look back at the parent planet.
+- **Galaxy exploration** generates systems as you approach them. You can fly from space down toward a planet's surface in the same trip.
+
 ## Editing the fractal
 
 The available controls follow the current formula. A single formula may have extensive **Shape** controls without offering a hybrid block editor.
@@ -106,9 +141,13 @@ The available controls follow the current formula. A single formula may have ext
 - **Sculpt** lets you work on a miniature in VR. Hold the model in one hand and position a **Slice** or **Fold** with the other. On desktop, set the axes and values directly.
 - **Animation** moves the shape while you explore. Try rotation, morphing and **Formula speed** on an animated world. Use [Recording](#photos-and-video) to plan a camera move or make a movie.
 
-![The desktop Shape editor beside the gold Mandelbulb of Aureate Citadel](docs/images/shape-editor.jpg)
+<a href="docs/images/shape-editor.jpg"><img src="docs/images/shape-editor.jpg" width="470" alt="The desktop Shape editor beside the gold Mandelbulb of Aureate Citadel"></a>
 
 **Try it in Aureate Citadel.** In **Fractal → Shape**, vary **Power** a little at a time and watch the large lobes reorganize. Return to the starting value, then increase **Iterations** while looking at the rim of a lobe. Power changes the rule itself. More iterations let the renderer follow the rule farther into fine detail, at a higher GPU cost.
+
+### Living Worlds
+
+Open **Fractal → Animation → Living Worlds** on a supported 3D scene. The geometry changes gradually as time passes. Watch from a familiar ledge to see a nearby passage widen, or follow a new route as the folds move. This controls the world itself. Use **Keyframe Animation** when you want to plan what the camera does over time.
 
 ## Materials and wildlife
 
@@ -122,13 +161,20 @@ The available controls follow the current formula. A single formula may have ext
 | **PBR** | Apply physical surface textures such as metal, stone or bark. Adjust brightness and blending, or use the texture alone. **Pick tiling** lets you point at a wall and set the scale from that distance |
 | **Flora & Fauna** | Grow grass, trees, ferns or coral. Choose creatures, change their density and range, and adjust how strongly luminous animals light nearby surfaces |
 
-| ![Tall green columns and shelves in Sporulating Canopy](docs/images/sporulating-canopy.jpg) | ![Pale ridged loops of Verdigris Reef against a turquoise horizon](docs/images/verdigris-reef.jpg) |
+| <a href="docs/images/sporulating-canopy.jpg"><img src="docs/images/sporulating-canopy.jpg" width="285" alt="Tall green columns and shelves in Sporulating Canopy"></a> | <a href="docs/images/verdigris-reef.jpg"><img src="docs/images/verdigris-reef.jpg" width="285" alt="Pale ridged loops of Verdigris Reef against a turquoise horizon"></a> |
 | :--- | :--- |
 | **Sporulating Canopy** · Follow the columns down through the canopy. | **Verdigris Reef** · Fly under a ribbed arch to find a sheltered view. |
 
 **Make a texture fit a wall.** Fly close enough to see the surface clearly and stop. In **Material → PBR**, select a texture and use **Pick tiling** on the wall. Choose **Pure PBR** to remove the underlying color treatment. Leave **Auto tiling** on to refit the texture as you explore different scales, or turn it off to keep your manual setting.
 
 **Try a reef.** Enable water under **Light → Environment**, then add coral, fish and jellyfish. Dive below the surface and lower the ambient light. The glow on a passing fish and the light it casts on the rock are easiest to see in a narrow channel.
+
+### Custom materials and inhabited scenes
+
+- **Use your own textures.** Add a texture folder under `textures` beside the PC executable. A color map is enough to start. Add normal and roughness maps to control how the surface responds to light. The app builds a thumbnail for the material browser.
+- **Save the whole look.** A **My materials** entry can carry the palette, procedural parameters or PBR choices across worlds. Use **Update** to revise an existing entry after adjusting it in the scene.
+- **Dress a large scene.** Set the plant density and visible range independently. Try moss, grass or ferns at ground level, trees or vines around larger structures, and coral and sponges underwater. Supported models use different levels of detail with distance.
+- **Watch the wildlife.** Enable fish or jellyfish in a flooded cavern and use the range and density settings to fit the size of the room. Luminous creatures can illuminate nearby rock. The lighting strength is adjustable separately from the presence of the creatures.
 
 ## Light, weather and water
 
@@ -139,9 +185,15 @@ The available controls follow the current formula. A single formula may have ext
 - **Dark Mode** lets you take the ambient light down to black. Raise **Twilight** to bring the outline of the cave back. Explore with a flashlight, moving colored lights or **Living light**. Adjust intensity, reach and pulse to suit the room.
 - **Light probes** let you illuminate a passage before entering. In VR walking mode, reach over your shoulder, grip and throw. Set the color, brightness, range and lifetime under **Light → Light probes**.
 
-![Cinder Synapse, with molten orange veins winding around connected spheres](docs/images/cinder-synapse.jpg)
+<a href="docs/images/cinder-synapse.jpg"><img src="docs/images/cinder-synapse.jpg" width="285" alt="Cinder Synapse, with molten orange veins winding around connected spheres"></a>
 
 **Try a lighting study in Cinder Synapse.** Save the starting view. Switch on Dark Mode, lower Twilight and turn off moving lights. Sweep the flashlight across the nearest sphere, then send a light probe into a gap beside it. The silhouette makes it easy to see how much of the space is hidden from the first viewpoint.
+
+### Build an environment around your viewpoint
+
+**Set below me** positions the water or lava from your current horizon and centers the level adjustment around that surface. Lower **water clarity** for a murky lagoon or raise it to see deep into a grotto. Waves, foam and spray are easiest to see from around the waterline. **Waterfalls** can be toggled separately, and placed waterfalls are stored with the scene.
+
+For a dark cave, set **Twilight** near zero and use a flashlight or a thrown probe to reveal the nearby folds. For daylight, let **Sun orbit** move the sun and choose the shadow quality that suits your GPU. **Atmosphere density** adds distance haze and softens the transition into the skybox.
 
 ## Flight, walking and climbing
 
@@ -183,6 +235,12 @@ Pick a track, browse folders, shuffle your playlist or add your own Ogg Vorbis a
 
 **A repeatable camera move.** In Keyframe Animation, frame an arch and press **Record camera movement**. Move the playhead forward, fly inside, change scale and press the same button again. Beyond the arch, turn back toward it and record a third camera key at a later time. Use **Record settings keyframe** when you only want to capture changes such as lighting. Preview the path before exporting. If it cuts through a wall, add a key in the middle of the opening.
 
+### Record in sections and compare renders
+
+**Session slots** hold separate takes until you quit the app. Capture a flight into a cavern, record a walk as a second take, then arrange the sections before export. A deliberate scene change remains a cut. Playback reconstructs motion between recorded samples, and **Camera smoothing** can reduce headset micro-movements in the exported shot.
+
+The renderer can replay a Journey at a higher quality than you used while flying. Choose **View distance** during export when a large interior needs more distant detail. **Export again** lets you compare settings from the same recording. You can include the track present at the start of the take and control the ambient sound mix separately.
+
 ### Choosing an export
 
 - **Flat MP4** supports landscape or portrait, 720p through 2160p, and 30 or 60 fps. Choose rendering detail separately from the LOW, NORMAL and BEST encoding presets. You can fly at a modest quality setting and render the same trip at Cinematic quality.
@@ -198,9 +256,11 @@ The cost of a view depends on the formula, iteration count and how much fine det
 
 - Start with a graphics preset. If a heavy scene slows down, adjust **View distance**, shadows and adaptive resolution. On supported GPUs, **DLSS** reconstructs a higher-resolution image and **Variable Rate Shading** can reduce work in parts of the view.
 - In PC VR, check the wrist display while moving. Try a gentler adaptive setting if fine details become noisy. Use the comfort options to adjust turning and movement.
-- **Graphics → UI & themes** changes the panel design and accent color while keeping the controls in the same places.
+- **Graphics → UI & Themes** changes the panel design and accent color. **UI · 2D / UI · 3D** chooses flat or raised controls independently on desktop and in PC VR. With desktop 3D enabled, buttons depress under the mouse pointer.
 
 **Reading the wrist display.** A 90 Hz headset has about 11.1 ms for each frame. At 72 Hz the budget is about 13.9 ms. If a complex interior runs slowly, hold the same view and change one option at a time. Try shadows first, then view distance. VRS can reduce shading work toward the edges of the view. Adaptive resolution changes the number of pixels rendered across the whole view.
+
+**Still refinement** uses stationary viewing time to improve the image on supported scenes. It is useful when you stop to study a complex surface. The desktop mirror, shadow settings and adaptive graphics controls can be tuned independently for a headset session.
 
 ## Standalone Quest
 
