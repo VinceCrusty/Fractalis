@@ -20,6 +20,7 @@ Fractalis turns mathematical formulas into places. Fly toward a tiny gap in a wa
 - **Travel** from a galaxy to a star system, down to a generated planet with oceans, forests and caves, and on to its moons.
 - **Invent** new shapes. **Formula Forge** writes and tests formulas of its own, and **Song fractals** lets your music write them.
 - **Move** by free flight, on foot, by climbing with your hands in VR, or with a jetpack.
+- **Pilot** a ship from its cockpit. The instruments read your real flight, and in VR you take the stick and the throttle in your own hands.
 - **Build** your own look with materials, plants, animals, weather, water and light.
 - **Keep** what you find as a saved world, a photo, a 360° panorama or a video.
 
@@ -30,7 +31,7 @@ Fractalis turns mathematical formulas into places. Fly toward a tiny gap in a wa
 > **Fractalis is hard on graphics cards.** The cost changes enormously from world to world, and even between two viewpoints in the same world. A scene that runs smoothly on one card can crawl on another, especially in VR. Read [Before you fly](#before-you-fly) for the settings that help most.
 
 **Start here** · [Before you fly](#before-you-fly) · [First flight](#first-flight) · [Finding your way around](#finding-your-way-around)  
-**Explore** · [Worlds](#worlds-and-collections) · [2D deep zoom](#2d-deep-zoom-and-3d-exploration) · [Planets](#planets-moons-and-galaxies) · [Movement](#flight-walking-and-climbing)  
+**Explore** · [Worlds](#worlds-and-collections) · [2D deep zoom](#2d-deep-zoom-and-3d-exploration) · [Planets](#planets-moons-and-galaxies) · [Movement](#flight-walking-and-climbing) · [Cockpit](#cockpit) · [Controls](#controls)  
 **Create** · [Generator](#generating-a-world) · [Formula Forge](#formula-forge) · [Evolution](#fractal-evolution) · [Editing](#editing-the-fractal) · [Materials](#materials-and-wildlife) · [Lighting](#light-weather-and-water)  
 **Listen and record** · [Sound](#music-and-sound) · [Song fractals](#song-fractals) · [Photos and video](#photos-and-video)  
 **More** · [Graphics](#graphics-and-comfort) · [Quest](#standalone-quest) · [Community](#community) · [Help](#help-and-feedback)
@@ -45,6 +46,8 @@ Fractalis for Windows needs a 64-bit system and a graphics card with Direct3D 11
 - **VR costs more than the desktop.** The headset needs two images, many times per second. Try a new world on the desktop first if you are unsure.
 - **Full load means heat and noise.** Expect fans to spin up. On a laptop, plug in the charger and give it some air.
 - **The first launch takes longer.** Fractalis unpacks shaders and images during the intro. Keep about 1 GB free for this cache. Later launches reuse it.
+- **The first start asks two things.** Choose English or one of 16 other languages, then let the short graphics benchmark run. You can watch it measure your card, and it sets the graphics options to match. Everything can be changed later under **Settings**.
+- **Updates come to you.** At launch, Fractalis looks for a newer version and offers it together with a list of what is new. You can switch the reminder off.
 - **New formulas start slow.** After you open a fresh find, a background process builds a faster version for your card. This can take from a few seconds to over a minute. Wait for **GPU optimized** before you judge the speed.
 
 ### If it stutters
@@ -65,6 +68,7 @@ Fractalis keeps a note of worlds that run badly in `Slow Worlds.log` inside `%LO
 
 - **New to VR?** Begin with slow flight and short sessions. Fast turns, scale changes and the jetpack can cause motion sickness. Take the headset off as soon as you feel unwell.
 - **Sensitive to flashing or fast-changing images?** Fractal detail can shimmer, and **Song fractals** and **Audio reaction** change the picture in time with the music. Leave them off if such images affect you.
+- **Narrow the view.** **Settings → Movement → Flight settings → Motion vignette** darkens the edge of the picture while you move or turn in VR. Raise it if fast flight unsettles you, or set it to zero if you never need it.
 - **Save before you experiment.** **My Worlds → Save current world** keeps both the scene and your viewpoint.
 
 ## First flight
@@ -77,6 +81,10 @@ Fractalis runs on **Windows desktop**, in **PC VR through OpenXR**, and in a sep
 4. Open **Scene → Sun orbit** and let the shadows move across the walls. For a completely different view, try **Dark Mode** and throw a light probe into the next chamber.
 5. Choose **My Worlds → Save current world**. This saves the scene and your viewpoint, so you can return to the same opening.
 
+<a href="docs/images/auto-scale-dive.webp"><img src="docs/images/auto-scale-dive.webp" width="470" alt="A flight into the orange lattice of Basalt Constellation: ever smaller arches of the same pattern open up"></a>
+
+*Auto Scale at work in **Basalt Constellation**. The camera flies at the lattice and shrinks to a thirty-second of its size on the way. The pattern never runs out.*
+
 ### Default PC controls
 
 | Action | Desktop | PC VR with right-handed controls |
@@ -85,10 +93,13 @@ Fractalis runs on **Windows desktop**, in **PC VR through OpenXR**, and in a sep
 | Look around | Drag with the right mouse button | Look around naturally. Turn with the right stick |
 | Speed up | Hold Shift | While moving with the left stick, squeeze the right trigger for up to 4× speed |
 | Change scale | Scroll over the feature you want to explore | Hold the right grip and move the right stick up or down |
+| Tilt and roll | With a game pad: right stick and the shoulder buttons | Hold the left trigger and move the right stick |
 | Toggle Auto Scale | Y | Y on the left controller |
 | Find your bindings | F1 or **Settings → Controls → Keyboard bindings** | **Settings → Controls → Controller bindings** |
 
 On desktop, drag with the left mouse button to orbit and the middle button to pan. Tab or Esc shows or hides the panel. Under **Settings → Controls** you can bind a second action to a long press, switch the pointer hand, or display the labeled controllers in VR.
+
+This is the short version. [Controls](#controls) has every key and button, with charts for VR controllers and game pads.
 
 ### Finding your way around
 
@@ -110,6 +121,8 @@ On desktop, drag with the left mouse button to orbit and the middle button to pa
 Browse hundreds of examples grouped by structure, pick a collection, or page through **All 3D Worlds**. Mark a favorite to keep a shortcut, or use **Sort** to order a gallery by likes, name or fractal type. Save a copy in **My Worlds** to keep your own camera, lighting and edits.
 
 - **3D worlds** include Mandelbulbs, Mandelboxes, Pseudo-Kleinian caverns, quaternion shapes, folded solids, branching structures, strange attractors and hybrids. Try the **Living Realms** collection for worlds that change as you travel.
+- **Showcase** gathers scenes that were composed by hand. It has megastructures such as **Space Truss** and **Hanging City**, alien places such as **Hive Canyon** and **Whispering Stalks**, and **Event Horizon**, a black hole whose glowing disc is bent around it by its own gravity.
+- **Structure Lab** keeps a gallery of its finds, among them strange attractors drawn as tubes you can fly along.
 - **Planets** have a section of their own, with oceans, forests, moons and a galaxy around them. See [Planets, moons and galaxies](#planets-moons-and-galaxies).
 - **2D and 2½D** include classic escape-time sets and relief views. Some 2D worlds can also open a separate, freely flyable 3D interpretation of the current view.
 - **Higher dimensions** appear as slices through selected 4D formulas. Change the slice or rotate it through another plane to reveal parts of the shape that were outside your view.
@@ -119,6 +132,14 @@ Browse hundreds of examples grouped by structure, pick a collection, or page thr
 | <a href="docs/images/basalt-constellation.jpg"><img src="docs/images/basalt-constellation.jpg" width="285" alt="Basalt Constellation, an orange lattice suspended in a star field"></a> | <a href="docs/images/seahorse-coast.jpg"><img src="docs/images/seahorse-coast.jpg" width="285" alt="The Seahorse Coast, a 2D Mandelbrot zoom with dark coves and glowing filaments"></a> |
 | :--- | :--- |
 | **Basalt Constellation** · In 3D, fly toward one of the larger openings, then turn around and look back through the lattice. | **Mandelbrot · The Seahorse Coast** · In 2D, follow one glowing filament until it splits. Zoom around the split to find the next spiral. |
+
+| <a href="docs/images/event-horizon.webp"><img src="docs/images/event-horizon.webp" width="285" alt="Event Horizon: a black hole with a bright disc of gas, seen from the rail of an observation deck"></a> | <a href="docs/images/hanging-city.jpg"><img src="docs/images/hanging-city.jpg" width="285" alt="Hanging City: towers with lit windows hang point down from a ceiling far above"></a> |
+| :--- | :--- |
+| **Event Horizon** · You arrive on an observation deck. The disc you see above and below the hole is one and the same ring, its far side lifted into view by gravity. | **Hanging City** · A megastructure from **Showcase**. Fly between the towers, then look up to see where they are fixed. |
+
+| <a href="docs/images/attractor-aizawa.jpg"><img src="docs/images/attractor-aizawa.jpg" width="285" alt="The Aizawa attractor as a bundle of orange and yellow tubes that wind around a sphere"></a> | <a href="docs/images/whispering-stalks.jpg"><img src="docs/images/whispering-stalks.jpg" width="285" alt="Whispering Stalks: tall green stems with glowing heads under an aurora"></a> |
+| :--- | :--- |
+| **Aizawa** · A strange attractor from **Structure Lab**. One path that never closes and never crosses itself. | **Whispering Stalks** · One of the alien worlds in **Showcase**, at night, with mist in its hollows. |
 
 **Leave a like.** The thumb in the corner of a built-in world shows how many people like it. You need a Community name to add yours. The app takes you to the registration if you don’t have one yet.
 
@@ -209,7 +230,7 @@ Formula Forge is one of several search modes. The others change the calculation 
 
 **Why does nothing move when I press Set parent?** A, B and C are saved slots. Open a result and press **Set parent A**, then open a different result and set **B**. Run **Breed** to see their offspring. Add a third candidate in **C** for **Evolve**. The slots survive a restart.
 
-Prefer to pick the next generation yourself? **Survival Mode** presents nine candidates. Choose the ones worth keeping, grow another generation and revisit the lineage in **Family tree**. For more specific structures, open **Structure Lab** and search a family of sphere constructions or try **Search all families**.
+Prefer to pick the next generation yourself? **Survival Mode** presents nine candidates. Choose the ones worth keeping, grow another generation and revisit the lineage in **Family tree**. For more specific structures, open **Structure Lab** and search a family of sphere constructions or try **Search all families**. Its **Chaos** tab grows strange attractors (Lorenz, Aizawa, Thomas, Rössler and Halvorsen) and clusters that form the way frost and lightning do, by diffusion-limited aggregation.
 
 ## Planets, moons and galaxies
 
@@ -219,7 +240,7 @@ Fractalis can generate whole planets on PC and in PC VR. Open **Worlds → 3D Wo
 
 *Seed **2008**, seen from orbit. About one in four new planets has rings.*
 
-Start in orbit and fly down. The clouds part, the coastline gains detail and the camera gradually lines up with the horizon. There is no loading screen between space and the forest floor. On foot, gravity points toward the center of the planet, so the ground stays beneath you wherever you land. The **Orbit**, **Cloud deck**, **High coast**, **Tidal gate**, **Grotto** and **Flooded hall** buttons take you straight to a first view.
+Start in orbit and fly down. Auto Scale switches itself on for the approach. The clouds part, the coastline gains detail and the camera gradually lines up with the horizon. There is no loading screen between space and the forest floor. On foot, gravity points toward the center of the planet, so the ground stays beneath you wherever you land. The **Orbit**, **Cloud deck**, **High coast**, **Tidal gate**, **Grotto** and **Flooded hall** buttons take you straight to a first view.
 
 ### Climates and landscapes
 
@@ -230,6 +251,7 @@ Start in orbit and fly down. The clouds part, the coastline gains detail and the
 - **Climate follows latitude.** Many planets have ice at the poles, deserts and savanna farther down, and rain forest around the equator. Others are covered by a single climate.
 - **Fifteen biomes** range from woodland, taiga and desert to ice worlds and lava landscapes. Alien biomes add spiral trees, hanging canopies, acid marshes and violet dunes. Change them under **Biomes & forests**.
 - **Strange patches.** On about a third of the temperate planets, red, blue, yellow or violet vegetation interrupts the green. Look for the colors from orbit.
+- **Overhangs and rock arches.** Switch on **Overhangs** under **Biomes & forests** and the mountains may lean out, undercut and form arches. The change takes effect after a restart.
 - **Rivers, lakes and volcanoes** cut through the terrain. **Visit volcano** drops you beside a crater with lava running down its flanks.
 - **Plants cast shadows** on the ground and on each other. Set tree and grass density separately to match your graphics card.
 - **Shortcuts** such as **Visit tropics**, **Visit grove**, **Visit waterline** and **Visit aurora** spare you the search.
@@ -310,11 +332,16 @@ Open **Fractal → Animation → Living Worlds** on a supported 3D scene. The ge
 - **Lighting presets** give you a starting point. Change the sun direction, exposure and color, then enable **Sun orbit** to move the sun. Set the shadow quality under **Settings → Graphics**.
 - **Background Glow** colors the space behind the fractal. **Skyboxes** puts a panorama around it. To add your own on PC, place a 2:1 equirectangular JPG or PNG in `%LOCALAPPDATA%\Fractalis\Skybox`.
 - **Environment → Weather** combines fog, rain, snow, wind, water, lava and waterfalls. Set the surface level from your current view. Adjust wave height and underwater visibility, then compare the **Lagoon**, **Cloud sea** and **Storm** presets.
+- **Fog has a page of its own.** **Environment → Weather → Fog: height, wind & color** separates **Ground mist** from **Distance fog**. Under **Weight & light**, heavy mist flows into hollows and pours over edges like dry ice, **Light shafts** let the sun fall through gaps, and the color can change from the ground to the top.
 - **Diving on PC.** Choose **Environment → Weather → Water**. Watch small bubbles rise past you as you dive. Raise **Water distortion** for a subtle shimmer. You can turn either effect off independently. Bubbles start on and distortion starts off.
 - **Dark Mode** lets you take the ambient light down to black. Raise **Twilight** to bring the outline of the cave back. Explore with a flashlight, moving colored lights or **Living light**, a glow that follows the edges and hollows of the fractal. Adjust intensity, reach and pulse to suit the room.
 - **Light probes** let you illuminate a passage before entering. In VR walking mode, reach over your shoulder, grip and throw. Set the color, brightness, range and lifetime under **Scene → Light probes**.
 
 <a href="docs/images/cinder-synapse.jpg"><img src="docs/images/cinder-synapse.jpg" width="285" alt="Cinder Synapse, with molten orange veins winding around connected spheres"></a>
+
+| <a href="docs/images/hive-canyon.jpg"><img src="docs/images/hive-canyon.jpg" width="285" alt="Hive Canyon: honeycomb walls with lit cells, mist on the ground and light falling between the arches"></a> | <a href="docs/images/lantern-lake.jpg"><img src="docs/images/lantern-lake.jpg" width="285" alt="Lantern Lake: a red gate and paper lanterns above a dark lake covered in mist"></a> |
+| :--- | :--- |
+| **Hive Canyon** · Heavy mist on the ground and light shafts between the arches. | **Lantern Lake** · Mist lies on the water around the gate. |
 
 **Try a lighting study in Cinder Synapse.** Save the starting view. Switch on Dark Mode, lower Twilight and turn off moving lights. Sweep the flashlight across the nearest sphere, then send a light probe into a gap beside it. The silhouette makes it easy to see how much of the space is hidden from the first viewpoint.
 
@@ -332,6 +359,10 @@ The **Flymode** button at the top of the PC menu switches between flying, walkin
 
 **Two ways to slow down.** To change how far from a surface Auto Scale responds, adjust **Settings → Movement → Auto Scale distance**. If you like your scale but overshoot the doorway, adjust your flight speed and distance response instead. You can also turn off Auto Scale and use the mouse wheel or the VR grip to set the scale by hand.
 
+**Know your size.** In VR, **Settings → Controls → Scale bar** puts a small colored bar beside your pointing hand that shows where you are between the smallest and the largest scale. **Scale number** shows the same as a figure from 0 to 100 at the top of the view, on the monitor too. Each can stay on or appear only while the scale changes.
+
+**Tilt and roll.** In VR, hold the left trigger and move the right stick: up and down tilts the world, left and right rolls it. Let go of the trigger and the stick turns and climbs again. A game pad rolls with its shoulder buttons.
+
 Under **Settings → Movement → Walk, jetpack & hands**, you can set walking speed, jump height, ascent speed and gravity separately. Grip a surface with a VR hand and pull yourself up. Enable **Climb launch** to push away from it, or try **Arm locomotion** to move by pushing against the ground. In a regular walk, the **Portal tool** links two surfaces. Aim at a broad, clear landing spot for the second shot.
 
 ### Jetpack
@@ -341,6 +372,14 @@ Press the mode button until it says **Jetpack**. Hold jump to rise, or push the 
 - **Fuel** lasts 90 seconds by default and refills in 10 seconds on the ground or in water. The gauge sits on your wrist in VR and in the lower right corner on desktop.
 - **Thrust** goes from a gentle 2 m/s up to an unreasonable 500 m/s. Set thrust, burn time and fall speed under **Settings → Movement → Walk, jetpack & hands**.
 - **Where to try it.** Jump off a mountain on a planet, or cross a wide hall in a fractal without changing your scale.
+
+**Three ways to steer it in VR.** Choose under **Jetpack steering** on the same page.
+
+| Setting | The thrust goes |
+| --- | --- |
+| **Stick** | Up, tilted by the walk stick as described above |
+| **Controller top** | Where the top of your controller points, as if the jet were strapped to the back of your hand. Turn the hand over and you dive |
+| **Pointing direction** | Where the controller points, as if you held a rocket in your fist. Point ahead and you shoot ahead, which suits sitting players |
 
 Start with low thrust in VR. Fast climbs and long drops are intense.
 
@@ -353,6 +392,105 @@ Start with low thrust in VR. Fast climbs and long drops are intense.
 | **Walk Journey → Jump Run** | Cross a course of 80 jumps. Try a new layout when you know the original route |
 
 **PC VR options.** Choose gloves or luminous Astral hands. With a compatible OpenXR runtime, **Settings → Controls → Hand tracking** lets you pinch to select menu items and close a hand around a surface to climb. Turn your wrist toward you to check frame rate and frame time.
+
+## Cockpit
+
+Switch on **Settings → Controls → Cockpit** and you sit in the pilot's seat of a small ship, on the monitor or in VR. Outside is the same fractal or planet as before. The cabin is lit by the sun and the sky of the world you fly through, and by its own instruments when it gets dark.
+
+<a href="docs/images/cockpit-dashboard.jpg"><img src="docs/images/cockpit-dashboard.jpg" width="760" alt="The dashboard of the ship from the pilot's seat: a large main display between two narrow wing displays, side consoles with switches, a golden fractal ahead"></a>
+
+<a href="docs/images/cockpit-black-hole.webp"><img src="docs/images/cockpit-black-hole.webp" width="470" alt="A flight toward a black hole, seen over the dashboard. The ship banks left and right and the horizon on the main display tilts with it"></a>
+
+*A slow weave toward **Event Horizon**. The horizon, the compass and the tapes on the main display follow every move of the ship.*
+
+| <a href="docs/images/cockpit-hanging-city.jpg"><img src="docs/images/cockpit-hanging-city.jpg" width="285" alt="Towers with lit windows fill the windscreen above the dashboard"></a> | <a href="docs/images/cockpit-space-truss.jpg"><img src="docs/images/cockpit-space-truss.jpg" width="285" alt="A lattice of steel girders with strings of lamps, seen from the cockpit"></a> |
+| :--- | :--- |
+| Between the towers of **Hanging City**. | Inside **Space Truss**, a megastructure from **Showcase**. |
+
+**The main display reads your real flight.**
+
+- An **attitude ball** with horizon, pitch ladder and a marker for the direction you actually move in.
+- A **heading tape** and a **compass** that shows your heading as a figure.
+- Tapes for **speed** and **scale** with large figures. The scale runs from 0 at the smallest size to 100 at the largest.
+- **Proximity**: one ray along the nose measures what lies ahead. The fan shows the range, how fast it closes and the seconds to contact, and a warning lights up before it gets tight.
+
+The smaller displays around it run on their own. All of them are drawn by the processor, so the instruments cost the graphics card next to nothing.
+
+### Flying by hand in VR
+
+In the ship your hands wear gloves. Reach for the stick on the right or the throttle on the left and close your hand, with grip or trigger. The glove takes hold of the handle and stays there until you open the hand.
+
+<a href="docs/images/controls-cockpit.png"><img src="docs/images/controls-cockpit.png" width="760" alt="Chart of the ship controls: throttle in the left hand, stick in the right hand"></a>
+
+| <a href="docs/images/cockpit-throttle.jpg"><img src="docs/images/cockpit-throttle.jpg" width="285" alt="The left console with the throttle lever pushed ahead along its gate"></a> | <a href="docs/images/cockpit-stick.jpg"><img src="docs/images/cockpit-stick.jpg" width="285" alt="The right console with the stick pulled back"></a> |
+| :--- | :--- |
+| The throttle on the left console, pushed ahead. | The stick on the right console, pulled back. |
+
+- **Throttle, left hand.** Push it ahead to fly, pull it back to reverse at up to half speed. It stays where you leave it, and a notch in the middle holds it at stop.
+- **Stick, right hand.** Tilt your wrist to pitch and roll, and twist it like a doorknob to turn the nose left or right. Let go and it springs back to the middle.
+- **Afterburner.** While your grip holds the stick, its trigger multiplies the thrust up to four times.
+- **Thumbsticks.** The left one slides the ship sideways and nudges it ahead and back. The right one turns it and makes it rise and sink.
+
+Keep your hands off both and the usual VR controls work as they always do. On the monitor, the stick and the throttle follow what you fly with the keyboard or a game pad.
+
+**Room to maneuver.** Auto Scale keeps four times its usual distance from surfaces while the cockpit is on, so the nose of the ship stays clear of the walls. The scale bar at your hand is hidden, because the main display shows your scale.
+
+## Controls
+
+These are the defaults. Change them under **Settings → Controls → Keyboard bindings** and **Controller bindings**, where each button can also carry a second action on a long press.
+
+### Keyboard and mouse
+
+| Action | Key or button |
+| --- | --- |
+| Fly forward, left, back, right | W, A, S, D |
+| Rise and sink | Space, Ctrl |
+| Fly faster | Hold Shift |
+| Look around | Drag with the right mouse button |
+| Orbit the view, pan | Drag with the left button, drag with the middle button |
+| Change scale | Mouse wheel, or E and Q |
+| Zoom in a 2D world | Hold the left mouse button to zoom in, the middle button to zoom out |
+| Auto Scale on or off | Y |
+| Lamp | F |
+| Throw a light probe | G |
+| Back to where you arrived | R |
+| Show or hide the menu | Tab or Esc |
+| Graphics quality | 1 to 6 |
+| Screenshot | F12 |
+| Full screen | F11 |
+| Music on or off | M |
+| List of bindings | F1 |
+| Open a world file | Ctrl+O |
+
+On foot, W, A, S and D walk and Space jumps. With the jetpack, hold Space to rise.
+
+### VR controllers
+
+<a href="docs/images/controls-vr.png"><img src="docs/images/controls-vr.png" width="760" alt="Chart of the default VR controller layout"></a>
+
+- **Two ways to fly.** Push the left stick to move where you look, or point the right controller and squeeze its trigger to fly where it points.
+- **Speed.** Click the left stick for twice the speed. While you fly with the stick, the right trigger adds up to four times. While you point to fly, squeeze the left trigger as well for four times.
+- **Turn, rise and sink** with the right stick.
+- **Tilt and roll.** Hold the left trigger first, then move the right stick. Up and down tilts the world, left and right rolls it.
+- **Scale.** Hold the right grip and move the right stick up or down. Or hold both grips and pull your hands apart or push them together.
+- **Morph.** Hold the left grip alone and move your hands to change the shape. On a planet, the same grip reshapes the land.
+- **On foot** the left stick walks and A jumps. Grip a surface to climb.
+
+**Left-handed controls** mirror the layout. With hand tracking, you pinch to select in the menu and close a hand around a surface to climb.
+
+### Game pad
+
+<a href="docs/images/controls-gamepad.png"><img src="docs/images/controls-gamepad.png" width="760" alt="Chart of the game pad layout"></a>
+
+Fractalis flies with an Xbox pad or any other pad that Windows sees as an XInput device, on the monitor and in VR. Plug it in, also while the app is running. Keyboard, mouse and VR controllers keep working beside it.
+
+- **Sticks.** Left to fly forward, back and sideways. Right to turn and to look up and down. Hold the left stick down for a boost, press the right one to switch smoothing.
+- **Triggers and shoulder buttons.** RT rises and LT sinks. In a 2D world they zoom. RB and LB roll.
+- **D-pad.** Up and down change your scale, left and right your flight speed.
+- **Buttons.** A switches Auto Scale, B the lamp, X steps through flying, walking and the jetpack, Y takes you back to where you arrived. Menu opens the panel and View switches Dark Mode.
+- **On foot** A or RT jumps. Hold it for the jetpack.
+
+The pad flies. The menu itself still wants the mouse, a VR controller or a hand.
 
 ## Music and sound
 
@@ -400,17 +538,20 @@ The renderer can replay a Journey at a higher quality than you used while flying
 - **VR180 3D** renders a forward hemisphere at 4K or 8K. You can turn your head during playback while the recorded camera carries you along the route.
 - **360° photos** let you look in any direction from one fixed point. Use **View last 360°** to check the result.
 
-Video export requires an NVIDIA card with NVENC. The app offers to download the video tools when you first need them. The download is about 323 MB. Keep about 750 MB free for the installation. Higher resolutions and stereo rendering take longer and need more graphics memory. Photos and movies go into **MyPhotos** and **MyVideos**.
+Video export requires an NVIDIA card with NVENC. The app offers to download the video tools when you first need them. The download is about 323 MB. Keep about 750 MB free for the installation. Higher resolutions and stereo rendering take longer and need more graphics memory. Photos and movies go into **MyPhotos** and **MyVideos**. **Open user files** on the Recording page opens the folder that holds them.
 
 ## Graphics and comfort
 
 The cost of a view depends on the formula, iteration count and how much fine detail fills the screen. A tiny fold seen up close can take more GPU time than a whole skyline. For a quick fix, use the checklist in [If it stutters](#if-it-stutters). This section explains what the settings do.
 
 - Start with a graphics preset. If a heavy scene slows down, adjust **View distance**, shadows and adaptive resolution. On supported GPUs, **DLSS** reconstructs a higher-resolution image and **Variable Rate Shading** can reduce work in parts of the view.
-- In PC VR, check the wrist display while moving. **Adaptive VR** lowers the resolution under sustained load. **Gentle** is the default and keeps at least 85%. **Balanced** goes down to 70%, **Performance** to 50%, and **Off** keeps it fixed. Adjust turning and movement under **Settings → Movement → Flight settings**.
-- **Settings → Interface** changes the panel design and accent color, with themes from retro to steampunk. **UI · 2D / UI · 3D** chooses flat or raised controls independently on desktop and in PC VR. With desktop 3D enabled, buttons depress under the mouse pointer.
+- In PC VR, check the wrist display while moving. **Adaptive VR** lowers the resolution under sustained load. **Gentle** is the default and keeps at least 85%. **Balanced** goes down to 70%, **Performance** to 50%, and **Off** keeps it fixed. It works upward too. When the card has time to spare, it raises the resolution, up to the full eye image, and gives that back first when the load returns. The Graphics page shows the size it renders and, in brackets, the full size of the eye image. Adjust turning and movement under **Settings → Movement → Flight settings**.
+- **Settings → Interface** changes the panel design and accent color, with themes from retro to steampunk. **UI · 2D / UI · 3D** chooses flat or raised controls independently on desktop and in PC VR. With desktop 3D enabled, buttons depress under the mouse pointer. In PC VR your controllers wear the theme too, with its colors, materials and lit buttons.
+- **Settings → Language** switches the menu between English and 16 other languages.
 
 **Reading the wrist display.** A 90 Hz headset has about 11.1 ms for each frame. At 72 Hz the budget is about 13.9 ms. If a complex interior runs slowly, hold the same view and change one option at a time. Try shadows first, then view distance. VRS can reduce shading work toward the edges of the view. Adaptive resolution changes the number of pixels rendered across the whole view.
+
+**VR Frame Generation** is an experiment for heavy worlds in PC VR. It uses OFXR, a separate program that Fractalis offers to install, to add an in-between frame to each rendered pair. **2×** renders at half the headset rate and doubles it. **Auto** leaves fast worlds at full rate and goes up to 4× on slow ones. The change needs a restart. The picture can look restless, so it is off unless you switch it on under **Settings → Graphics**.
 
 **Still refinement** uses stationary viewing time to improve the image on supported scenes. It is useful when you stop to study a complex surface. The desktop mirror, shadow settings and adaptive graphics controls can be tuned independently for a headset session.
 
