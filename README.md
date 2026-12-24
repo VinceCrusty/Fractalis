@@ -2,7 +2,7 @@
 
 # Fractalis
 
-**Fly through fractals. Land on planets. Invent shapes nobody has seen before.**
+**Fly through fractals. Land on planets. Drive where no road could be. Invent shapes nobody has seen before.**
 
 [Downloads](https://github.com/VinceCrusty/Fractalis/releases) · [Discussions](https://github.com/VinceCrusty/Fractalis/discussions) · [Report a bug](https://github.com/VinceCrusty/Fractalis/issues/new)
 
@@ -20,9 +20,15 @@ Fractalis turns mathematical formulas into places. Fly toward a tiny gap in a wa
 - **Travel** from a galaxy to a star system, down to a generated planet with oceans, forests and caves, and on to its moons.
 - **Invent** new shapes. **Formula Forge** writes and tests formulas of its own, and **Song fractals** lets your music write them.
 - **Move** by free flight, on foot, by climbing with your hands in VR, or with a jetpack.
-- **Pilot** a ship from its cockpit. The instruments read your real flight, and in VR you take the stick and the throttle in your own hands.
-- **Build** your own look with materials, plants, animals, weather, water and light.
+- **Pilot** a spaceship from its cockpit. The instruments read your real flight, and in VR you take the stick and the throttle in your own hands. Land, step out, look at your ship from outside, and board it again.
+- **Drive** a V8 buggy with afterburner and jump booster over fractals, planets and moons.
+- **Race** through glowing rings that Fractalis lays through the world you are in.
+- **Build** your own look with materials, plants, animals, weather, water and light, or turn the whole fractal into glass.
 - **Keep** what you find as a saved world, a photo, a 360° panorama or a video.
+
+| <a href="docs/images/shuttle-coast.jpg"><img src="docs/images/shuttle-coast.jpg" width="285" alt="A red and gold shuttle with a glass canopy stands in shallow turquoise water below a cliff"></a> | <a href="docs/images/buggy-caverns.jpg"><img src="docs/images/buggy-caverns.jpg" width="285" alt="A white and orange buggy with open wheels on the green, veined floor of a cave"></a> |
+| :--- | :--- |
+| **[The shuttle](#spaceship)**, parked in a bay. | **[The buggy](#buggy)** in Opaline Caverns. |
 
 > **Free at launch · First public build coming soon**  
 > Look for your platform under **Assets** on the [Releases page](https://github.com/VinceCrusty/Fractalis/releases). Fractalis loads **Community worlds** packs automatically. Neither those packs nor GitHub’s “Source code” archives install the app.
@@ -31,7 +37,7 @@ Fractalis turns mathematical formulas into places. Fly toward a tiny gap in a wa
 > **Fractalis is hard on graphics cards.** The cost changes enormously from world to world, and even between two viewpoints in the same world. A scene that runs smoothly on one card can crawl on another, especially in VR. Read [Before you fly](#before-you-fly) for the settings that help most.
 
 **Start here** · [Before you fly](#before-you-fly) · [First flight](#first-flight) · [Finding your way around](#finding-your-way-around)  
-**Explore** · [Worlds](#worlds-and-collections) · [2D deep zoom](#2d-deep-zoom-and-3d-exploration) · [Planets](#planets-moons-and-galaxies) · [Movement](#flight-walking-and-climbing) · [Cockpit](#cockpit) · [Controls](#controls)  
+**Explore** · [Worlds](#worlds-and-collections) · [2D deep zoom](#2d-deep-zoom-and-3d-exploration) · [Planets](#planets-moons-and-galaxies) · [Movement](#flight-walking-and-climbing) · [Spaceship](#spaceship) · [Buggy](#buggy) · [Controls](#controls)  
 **Create** · [Generator](#generating-a-world) · [Formula Forge](#formula-forge) · [Evolution](#fractal-evolution) · [Editing](#editing-the-fractal) · [Materials](#materials-and-wildlife) · [Lighting](#light-weather-and-water)  
 **Listen and record** · [Sound](#music-and-sound) · [Song fractals](#song-fractals) · [Photos and video](#photos-and-video)  
 **More** · [Graphics](#graphics-and-comfort) · [Quest](#standalone-quest) · [Community](#community) · [Help](#help-and-feedback)
@@ -120,7 +126,7 @@ This is the short version. [Controls](#controls) has every key and button, with 
 
 Browse hundreds of examples grouped by structure, pick a collection, or page through **All 3D Worlds**. Mark a favorite to keep a shortcut, or use **Sort** to order a gallery by likes, name or fractal type. Save a copy in **My Worlds** to keep your own camera, lighting and edits.
 
-- **3D worlds** include Mandelbulbs, Mandelboxes, Pseudo-Kleinian caverns, quaternion shapes, folded solids, branching structures, strange attractors and hybrids. Try the **Living Realms** collection for worlds that change as you travel.
+- **3D worlds** include Mandelbulbs, Mandelboxes, Pseudo-Kleinian caverns, quaternion shapes, folded solids, branching structures, strange attractors and hybrids, among them sponges crossed with Kleinian halls and towers built from blocks. Try the **Living Realms** collection for worlds that change as you travel.
 - **Showcase** gathers scenes that were composed by hand. It has megastructures such as **Space Truss** and **Hanging City**, alien places such as **Hive Canyon** and **Whispering Stalks**, and **Event Horizon**, a black hole whose glowing disc is bent around it by its own gravity.
 - **Structure Lab** keeps a gallery of its finds, among them strange attractors drawn as tubes you can fly along.
 - **Planets** have a section of their own, with oceans, forests, moons and a galaxy around them. See [Planets, moons and galaxies](#planets-moons-and-galaxies).
@@ -140,6 +146,12 @@ Browse hundreds of examples grouped by structure, pick a collection, or page thr
 | <a href="docs/images/attractor-aizawa.jpg"><img src="docs/images/attractor-aizawa.jpg" width="285" alt="The Aizawa attractor as a bundle of orange and yellow tubes that wind around a sphere"></a> | <a href="docs/images/whispering-stalks.jpg"><img src="docs/images/whispering-stalks.jpg" width="285" alt="Whispering Stalks: tall green stems with glowing heads under an aurora"></a> |
 | :--- | :--- |
 | **Aizawa** · A strange attractor from **Structure Lab**. One path that never closes and never crosses itself. | **Whispering Stalks** · One of the alien worlds in **Showcase**, at night, with mist in its hollows. |
+
+| <a href="docs/images/bell-foundry.jpg"><img src="docs/images/bell-foundry.jpg" width="285" alt="The Bell Foundry: an egg-shaped tower with small square windows stands on beaded legs, more columns fade into brown haze"></a> | <a href="docs/images/glass-shell.jpg"><img src="docs/images/glass-shell.jpg" width="285" alt="Blown Glass Shell: a spiral of clear, pink glass that bends the colors behind it"></a> |
+| :--- | :--- |
+| **The Bell Foundry** · Every tower is a stack of bells. Look through one of the small windows, then fly in. | **Blown Glass Shell** · A shape from **Showcase** made of glass. What lies behind it bends as you move. |
+
+**Pictures you can look into.** In PC VR, the picture on a world card has real depth, like a small box with the world inside. On the monitor it turns a little with the mouse. Worlds you save get the same.
 
 **Leave a like.** The thumb in the corner of a built-in world shows how many people like it. You need a Community name to add yours. The app takes you to the registration if you don’t have one yet.
 
@@ -174,6 +186,7 @@ Open **Fractal → Shape → Explore in 3D** to fly through one of three experim
 | A particular formula or hybrid | **… → Generate** on its world card | Explore new variations based on the selected recipe |
 | A collection you already like | Select **All 3D Worlds**, **Full gallery** or **My Worlds** as the source | Draw from the 3D catalog, include 2D and relief, or use your own saved worlds |
 | A completely new formula | **Fractal Evolution → Formula Forge** | Let the app write, test and breed formulas of its own |
+| The world you are in, as a new shape | **Roll parameters**, here and on the **Fractal** tab | Rolls the numbers behind the shape. Formula, material and light stay as they are, and **Undo** brings the old shape back |
 | A new mathematical starting point | **Random formula**, **Experimental IFS** or **Equation Lab** | Try different formula combinations, repeated transformations, or reroll individual X, Y and Z expressions |
 
 A seed is useful for repeating an experiment with the same settings. Save the **world** if you also want to preserve manual changes and the exact view you found.
@@ -260,7 +273,7 @@ Start in orbit and fly down. Auto Scale switches itself on for the approach. The
 
 ### Oceans and caves
 
-Dive in at the **Flooded hall** or open **Environment → Ocean → Sea life**. Reefs, kelp, fish, jellyfish and hot vents share the seabed, and plankton lights up where you swim. Switch on Dark Mode to see the glow at its best. **Calm**, **Breeze** and **Storm** set the waves. Set **Water plants** to **Natural**, **Glowing** or **Both**.
+Dive in at the **Flooded hall** or open **Environment → Ocean → Sea life**. Reefs, kelp, fish, jellyfish and hot vents share the seabed, and plankton lights up where you swim. Switch on Dark Mode to see the glow at its best. **Calm**, **Breeze** and **Storm** set the waves. Raise **Wave height** above 1 and a heavy sea sets in, with long rollers that slow down near the beach and break as surf. Set **Water plants** to **Natural**, **Glowing** or **Both**.
 
 ### Day, night and the sky
 
@@ -332,7 +345,8 @@ Open **Fractal → Animation → Living Worlds** on a supported 3D scene. The ge
 - **Lighting presets** give you a starting point. Change the sun direction, exposure and color, then enable **Sun orbit** to move the sun. Set the shadow quality under **Settings → Graphics**.
 - **Background Glow** colors the space behind the fractal. **Skyboxes** puts a panorama around it. To add your own on PC, place a 2:1 equirectangular JPG or PNG in `%LOCALAPPDATA%\Fractalis\Skybox`.
 - **Environment → Weather** combines fog, rain, snow, wind, water, lava and waterfalls. Set the surface level from your current view. Adjust wave height and underwater visibility, then compare the **Lagoon**, **Cloud sea** and **Storm** presets.
-- **Fog has a page of its own.** **Environment → Weather → Fog: height, wind & color** separates **Ground mist** from **Distance fog**. Under **Weight & light**, heavy mist flows into hollows and pours over edges like dry ice, **Light shafts** let the sun fall through gaps, and the color can change from the ground to the top.
+- **Fog has a page of its own.** **Environment → Effects → Fog: height, wind & color** separates **Ground mist** from **Distance fog**. Under **Weight & light**, heavy mist flows into hollows and pours over edges like dry ice, **Light shafts** let the sun fall through gaps, and the color can change from the ground to the top.
+- **Glass on PC.** **Environment → Effects → Glass** makes the fractal transparent. You look through its walls at what lies behind them, bent and tinted. Start with **Clear glass**, **Stained glass**, **Bottle glass**, **Crystal** or **Rippled glass**, then set how much it bends the view and how deep the light gets. The same page has mirrors, floating spheres and rings of light.
 - **Diving on PC.** Choose **Environment → Weather → Water**. Watch small bubbles rise past you as you dive. Raise **Water distortion** for a subtle shimmer. You can turn either effect off independently. Bubbles start on and distortion starts off.
 - **Dark Mode** lets you take the ambient light down to black. Raise **Twilight** to bring the outline of the cave back. Explore with a flashlight, moving colored lights or **Living light**, a glow that follows the edges and hollows of the fractal. Adjust intensity, reach and pulse to suit the room.
 - **Light probes** let you illuminate a passage before entering. In VR walking mode, reach over your shoulder, grip and throw. Set the color, brightness, range and lifetime under **Scene → Light probes**.
@@ -353,7 +367,7 @@ For a dark cave, set **Twilight** near zero and use a flashlight or a thrown pro
 
 ## Flight, walking and climbing
 
-The **Flymode** button at the top of the PC menu switches between flying, walking and the jetpack.
+The mode button at the top of the PC menu steps through flying, walking, the jetpack, the cockpit and the buggy. Leave out the ones you never use under **Settings → Movement → Ways to move**.
 
 **Free flight** is useful for finding an entrance. **Auto Scale** helps you follow it as it narrows. Distance-based speed changes how fast you move near a surface. To return to a particular ledge later, save a position under **Settings → Movement → Positions & camera tours**.
 
@@ -393,9 +407,9 @@ Start with low thrust in VR. Fast climbs and long drops are intense.
 
 **PC VR options.** Choose gloves or luminous Astral hands. With a compatible OpenXR runtime, **Settings → Controls → Hand tracking** lets you pinch to select menu items and close a hand around a surface to climb. Turn your wrist toward you to check frame rate and frame time.
 
-## Cockpit
+## Spaceship
 
-Switch on **Settings → Controls → Cockpit** and you sit in the pilot's seat of a small ship, on the monitor or in VR. Outside is the same fractal or planet as before. The cabin is lit by the sun and the sky of the world you fly through, and by its own instruments when it gets dark.
+Choose **Cockpit** at the top of **Settings → Movement**, or press the mode button until it says so, and you sit in the pilot's seat of a small ship, on the monitor or in VR. Outside is the same fractal or planet as before. The cabin is lit by the sun and the sky of the world you fly through, and by its own instruments when it gets dark.
 
 <a href="docs/images/cockpit-dashboard.jpg"><img src="docs/images/cockpit-dashboard.jpg" width="760" alt="The dashboard of the ship from the pilot's seat: a large main display between two narrow wing displays, side consoles with switches, a golden fractal ahead"></a>
 
@@ -433,7 +447,61 @@ In the ship your hands wear gloves. Reach for the stick on the right or the thro
 
 Keep your hands off both and the usual VR controls work as they always do. On the monitor, the stick and the throttle follow what you fly with the keyboard or a game pad.
 
+**Three switches on the left console** work with a fingertip in VR. **LIGHT** is the searchlight and **DARK MODE** turns the world dark. **WARP** charges for a moment, stretches the stars into streaks and drops you into the next world of the collection. Over a planet it takes you to a new planet nobody has visited. Press it again while it charges to call it off. On the monitor, the same jump is a button on the Movement page.
+
+<a href="docs/images/shuttle-warp.jpg"><img src="docs/images/shuttle-warp.jpg" width="470" alt="White streaks of stars run out from a blue glow ahead of the dashboard during a warp jump"></a>
+
 **Room to maneuver.** Auto Scale keeps four times its usual distance from surfaces while the cockpit is on, so the nose of the ship stays clear of the walls. The scale bar at your hand is hidden, because the main display shows your scale.
+
+### Step out and look around
+
+| <a href="docs/images/shuttle-observatory.jpg"><img src="docs/images/shuttle-observatory.jpg" width="285" alt="The red shuttle hovers above rows of marbled spheres under a ceiling of stone plates"></a> | <a href="docs/images/shuttle-foundry.jpg"><img src="docs/images/shuttle-foundry.jpg" width="285" alt="The shuttle in white with red wing tips in front of pale towers under a violet sky"></a> |
+| :--- | :--- |
+| In **Nacre Observatory**, in Crimson Gold. | In **Meridian Foundry**, in the classic paint. |
+
+Switch to **Flight**, **Walk** or **Jetpack** and you stand beside your ship. It glides down to the ground below, sets its landing legs on the slope and waits there. Come back within 40 meters and choose **Cockpit** to board it. Where there is nothing to stand on, the ship is gone, and you get a new one the next time.
+
+**Ten paints**, from **Classic** and **Midnight** to **Copper** and **Obsidian**, are under **Settings → Movement → Ship, paint & ring race**. The same page decides whether the ship lands when you get out.
+
+### Ring race
+
+<a href="docs/images/ring-race.jpg"><img src="docs/images/ring-race.jpg" width="470" alt="A green ring of light hangs between terracotta towers, seen over the dashboard"></a>
+
+Open **Settings → Movement → Ship, paint & ring race**, pick **Easy**, **Normal**, **Hard** or **Extreme** and press **Lay a course here**. Fractalis feels its way through the world around you and hangs up to 28 rings along a route that is free to fly. The clock starts at the first ring. Bronze, silver and gold are waiting, and your best time for each course is kept. The ship holds one size and one speed for everybody: 20 m/s at full throttle, up to 80 with the afterburner.
+
+No idea where to begin? **Fly this place** offers 24 prepared starts, from **The Long Nave** to **Vault Break**. Planets, 2D worlds and walking trails have no races.
+
+## Buggy
+
+Choose **Buggy** at the top of **Settings → Movement**. It lands on the nearest ground below you, in a fractal, on a planet or on a moon, and you sit at the wheel. Four wheels on long suspension follow the ground, the V8 answers to the trigger, and the jump booster takes you over whatever is in the way.
+
+<a href="docs/images/buggy-xeno.webp"><img src="docs/images/buggy-xeno.webp" width="640" alt="The buggy races over purple ground between glowing mushrooms and twisted trees, fires its afterburner and jumps"></a>
+
+*Afterburner, then the jump booster, in the alien forest of planet **2026**, with **Xenoflora** chosen under **Biomes & forests**.*
+
+| <a href="docs/images/buggy-amber.jpg"><img src="docs/images/buggy-amber.jpg" width="285" alt="The buggy in golden grass under red and yellow autumn trees"></a> | <a href="docs/images/buggy-shore.jpg"><img src="docs/images/buggy-shore.jpg" width="285" alt="The buggy among orange grass and spiral trees beside a pink sea"></a> |
+| :--- | :--- |
+| **Amber grove**, on planet **77**. | **Crimson steppe**, on the shore of planet **90210**. |
+
+| <a href="docs/images/buggy-seat.jpg"><img src="docs/images/buggy-seat.jpg" width="285" alt="The view from the seat of the buggy on a moon: steering wheel, dusty white mudguards, pale ground under a black sky"></a> | <a href="docs/images/buggy-lava.jpg"><img src="docs/images/buggy-lava.jpg" width="285" alt="The buggy on a slope of orange, flowing patterns"></a> |
+| :--- | :--- |
+| At the wheel, on a moon. Low gravity makes for long jumps. | In a fractal, **Harmonic Pillars**. |
+
+| Action | PC VR | Game pad | Keyboard |
+| --- | --- | --- | --- |
+| Drive | Right trigger | RT | W |
+| Brake, then reverse | Left stick back | Left stick back | S |
+| Steer | Grip the steering wheel, or use a stick | Left stick | A, D |
+| Afterburner | Left trigger | LT | Shift |
+| Jump booster | A | A | Space |
+
+- **Take the wheel.** In VR, close your hand on the rim and turn it, with one hand or two. The gloves hold on.
+- **Set it up your way.** **Settings → Movement → Buggy settings** has the top speed (5 to 80 m/s, more with the afterburner), jump strength, gravity, engine volume and six paints. The first one, **Trail Orange**, has seen some years of dust and gravel.
+- **It gets you back.** Drive off an edge into nothing, or end up on your side, and a moment later you stand on the last safe ground.
+- **It floats**, so a lake is no obstacle.
+- **Too small a world?** Where a full-size buggy finds no room, you and the buggy shrink until it does.
+
+Fast driving with jumps is intense in VR. Start with a low top speed.
 
 ## Controls
 
@@ -487,8 +555,9 @@ Fractalis flies with an Xbox pad or any other pad that Windows sees as an XInput
 - **Sticks.** Left to fly forward, back and sideways. Right to turn and to look up and down. Hold the left stick down for a boost, press the right one to switch smoothing.
 - **Triggers and shoulder buttons.** RT rises and LT sinks. In a 2D world they zoom. RB and LB roll.
 - **D-pad.** Up and down change your scale, left and right your flight speed.
-- **Buttons.** A switches Auto Scale, B the lamp, X steps through flying, walking and the jetpack, Y takes you back to where you arrived. Menu opens the panel and View switches Dark Mode.
+- **Buttons.** A switches Auto Scale, B the lamp, X steps through the ways to move, Y takes you back to where you arrived. Menu opens the panel and View switches Dark Mode.
 - **On foot** A or RT jumps. Hold it for the jetpack.
+- **In the buggy** RT drives, LT fires the afterburner, A jumps and the left stick steers.
 
 The pad flies. The menu itself still wants the mouse, a VR controller or a hand.
 
@@ -555,9 +624,17 @@ The cost of a view depends on the formula, iteration count and how much fine det
 
 **Still refinement** uses stationary viewing time to improve the image on supported scenes. It is useful when you stop to study a complex surface. The desktop mirror, shadow settings and adaptive graphics controls can be tuned independently for a headset session.
 
+### Magic Eye
+
+<a href="docs/images/magic-eye.jpg"><img src="docs/images/magic-eye.jpg" width="760" alt="A random-dot pattern in which a hidden fractal appears when you look through it"></a>
+
+**Settings → Graphics → Magic Eye** turns the picture on your monitor into a random-dot stereogram, live. Look through the screen as if at something far behind it, until the two dots at the bottom become three. Then the fractal stands out of the pattern, without a headset or glasses, and you can keep flying. Fifteen sliders change the pattern, and **Random look** rolls a new one. It works on the desktop only.
+
+*Try it with this one. Can you see the Mandelbulb? Click the picture if it is too small on your screen.*
+
 ## Standalone Quest
 
-The Meta Quest 3 edition runs on the headset without a PC. It is a separate app built around a mobile chip, so it is calmer and more limited than the PC version. Planets, Formula Forge, Song fractals, the jetpack and journeys need the PC edition.
+The Meta Quest 3 edition runs on the headset without a PC. It is a separate app built around a mobile chip, so it is calmer and more limited than the PC version. Planets, the spaceship, the buggy, Formula Forge, Song fractals, the jetpack and journeys need the PC edition.
 
 Fly in a real-time stereo preview, then hold a viewpoint while a more detailed 360° panorama fills in. Turn your head to inspect the scene as it renders. The headset shows worlds supported by its installed renderer.
 
@@ -584,4 +661,4 @@ Open **Worlds → 3D Worlds → Community** to browse as a guest. Search by titl
 
 ## Help and feedback
 
-Share a discovery in [Discussions](https://github.com/VinceCrusty/Fractalis/discussions) or [report a bug](https://github.com/VinceCrusty/Fractalis/issues/new). Include your platform, graphics card, app version, world or seed, and the steps that reproduce the problem. For slow worlds, add the matching lines from `Slow Worlds.log`. Remove personal information from screenshots and logs.
+Share a discovery in [Discussions](https://github.com/VinceCrusty/Fractalis/discussions) or [report a bug](https://github.com/VinceCrusty/Fractalis/issues/new). Include your platform, graphics card, app version, world or seed, and the steps that reproduce the problem. For slow worlds, add the matching lines from `Slow Worlds.log`. If the graphics driver fails, Fractalis starts again by itself in the same world and writes down what the card was doing in `Graphics Errors.log`, in the same folder. Please attach that one too. Remove personal information from screenshots and logs.
