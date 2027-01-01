@@ -24,8 +24,9 @@ Fractalis turns mathematical formulas into places. Fly toward a tiny gap in a wa
 - **Get anywhere** with a grappling hook, a portal tool and magnetic boots that hold on walls and ceilings
 - **Pilot** a spaceship from its cockpit. The instruments read your real flight, and in VR you take the stick and the throttle in your own hands. Or fly it from behind, land, step out and walk around it
 - **Drive** a V8 buggy with afterburner and jump booster over fractals, planets and moons. Switch on its magnetic wheels and it drives up the wall and along the ceiling
-- **Race** through glowing rings that Fractalis lays through the world you are in
-- **Build** your own look with materials, plants, animals, weather, water and light. Turn a fractal into glass, wax or gemstone, or set it on fire
+- **Race** buggies through loops inside a fractal, or fly through glowing rings that Fractalis lays through the world you are in
+- **Build** your own look with materials, plants, animals, weather, water and light. Turn a fractal into glass, wax or gemstone, let fur grow on it, set it on fire or call up a thunderstorm
+- **Touch** it. Leave gold where your hand has been, clap to hear how large the cave is, or stroke a wall until it purrs
 - **Keep** what you find as a saved world, a photo, a 360° panorama or a video
 
 | <a href="docs/images/ship-maelstrom.webp"><img src="docs/images/ship-maelstrom.webp" width="285" alt="A white and red shuttle, seen from behind, flies through a tunnel of blue, foaming waves"></a> | <a href="docs/images/buggy-caverns.jpg"><img src="docs/images/buggy-caverns.jpg" width="285" alt="A white and orange buggy with open wheels on the green, veined floor of a cave"></a> |
@@ -47,7 +48,7 @@ Fractalis turns mathematical formulas into places. Fly toward a tiny gap in a wa
 > **Fractalis is hard on graphics cards.** The cost changes enormously from world to world, and even between two viewpoints in the same world. A scene that runs smoothly on one card can crawl on another, especially in VR. Read [Before you fly](#before-you-fly) for the settings that help most.
 
 **Start here** · [Before you fly](#before-you-fly) · [First flight](#first-flight) · [Finding your way around](#finding-your-way-around)  
-**Explore** · [Worlds](#worlds-and-collections) · [2D deep zoom](#2d-deep-zoom-and-3d-exploration) · [Planets](#planets-moons-and-galaxies) · [Movement](#flight-walking-and-climbing) · [Your body](#your-body-in-vr) · [Wings](#wings) · [Water jet](#water-jet) · [Spaceship](#spaceship) · [Buggy](#buggy) · [Controls](#controls)  
+**Explore** · [Worlds](#worlds-and-collections) · [2D deep zoom](#2d-deep-zoom-and-3d-exploration) · [Planets](#planets-moons-and-galaxies) · [Movement](#flight-walking-and-climbing) · [Your body](#your-body-in-vr) · [Wings](#wings) · [Water jet](#water-jet) · [Spaceship](#spaceship) · [Buggy](#buggy) · [Buggy race](#buggy-race) · [Controls](#controls)  
 **Create** · [Generator](#generating-a-world) · [Formula Forge](#formula-forge) · [Own formulas](#own-formulas) · [Evolution](#fractal-evolution) · [Editing](#editing-the-fractal) · [Materials](#materials-and-wildlife) · [Skins and fire](#new-skins-for-a-fractal) · [Lighting](#light-weather-and-water)  
 **Listen and record** · [Sound](#music-and-sound) · [Song fractals](#song-fractals) · [Photos and video](#photos-and-video)  
 **More** · [Graphics](#graphics-and-comfort) · [Quest](#standalone-quest) · [Community](#community) · [Help](#help-and-feedback)
@@ -221,12 +222,12 @@ Open **Fractal → Shape → Explore in 3D** to fly through one of three experim
 | A particular formula or hybrid | **… → Generate** on its world card | Explore new variations based on the selected recipe |
 | A collection you already like | Select **All 3D Worlds**, **Full gallery** or **My Worlds** as the source | Draw from the 3D catalog, include 2D and relief, or use your own saved worlds |
 | A completely new formula | **Fractal Evolution → Formula Forge** | Let the app write, test and breed formulas of its own |
-| A formula you wrote or found yourself | **Generator → OpenCL Formulas** | A text file becomes a world. See [Own formulas](#own-formulas) |
+| A formula you wrote or found yourself | **Generator → OpenCL Formulas** | A text file becomes a world. See [Own formulas](#own-formulas). Choose **OpenCL Formulas** as the source to roll variations of the samples and your own files |
 | The world you are in, as a new shape | **Roll parameters**, here and on the **Fractal** tab | Rolls the numbers behind the shape. Formula, material, light and your view of it stay as they are, and **Undo** brings the old shape back |
 | The shape, in new colors | **Random material**, on the **Fractal** and **Material** tabs | Rolls a new look and leaves the shape alone |
 | A new mathematical starting point | **Random formula**, **Experimental IFS** or **Equation Lab** | Try different formula combinations, repeated transformations, or reroll individual X, Y and Z expressions |
 
-**Pull the formula apart.** In PC VR, hold the left grip and pull your hands apart. The shape turns into another one while you pull and back again when you push. Let go and it stays. Fractalis looks for a new way each time, so the next pull leads somewhere else. **Fractal → Animation** has a switch if you only want to bend the shape instead.
+**Pull the formula apart.** In PC VR, hold the left grip and pull your hands apart. The shape turns into another one while you pull and back again when you push. Let go and it stays. One grip holds seven movements: both hands apart, up or forward, and either wrist turned or tilted. Press the right trigger to keep the shape and go on in a new way. Fractalis looks for other ways each time, so the next pull leads somewhere else. **Fractal → Animation** has a switch if you only want to bend the shape instead.
 
 A seed is useful for repeating an experiment with the same settings. Save the **world** if you also want to preserve manual changes and the exact view you found.
 
@@ -278,7 +279,7 @@ __constant float power = 8.0f;     // slider 2 .. 16
 
 - **Sliders come by themselves.** Fractalis finds the constants in your formula and puts them on the **Shape** page. Write `// slider 2 .. 16` behind one to choose its range. **Roll parameters** tries other numbers for you
 - **Mistakes are harmless.** An error is shown with its line, and the picture stays as it was. A new formula needs about 3 to 20 seconds before you see it
-- **Nine samples** are there to take apart, from a tower of burning ships to Kleinian lace. **Edit text** copies a sample to your own folder first
+- **Ten samples** are there to take apart, from a tower of burning ships to **Clifford Nouveau**, curling ribbons folded in four dimensions. **Edit text** copies a sample to your own folder first
 - **Formulas from Mandelbulber 2.** Copy the text of one of its OpenCL files (`.cl`) and press **From clipboard**. Fractalis adds what the file leaves out and turns its most important settings into sliders. Two or more steps below each other take turns and make a hybrid. The files are not part of Fractalis
 - **Share it.** A saved world holds the whole text and doesn’t need the file. When you share it in [Community](#community), the text becomes public too
 
@@ -424,6 +425,14 @@ Open **Material → Classic → Smart materials** and pick a look such as **Gold
 
 **Environment → Effects → Surfaces** changes what a fractal is made of. The skins work in every 3D world on PC, can lie on top of each other and are saved with the world.
 
+<a href="docs/images/anemone-hollow.jpg"><img src="docs/images/anemone-hollow.jpg" width="640" alt="Anemone Hollow: a hollow of round tufts covered in long red, yellow and turquoise fur"></a>
+
+***Anemone Hollow** wears [fur](#fur).*
+
+| <a href="docs/images/mended-moons.jpg"><img src="docs/images/mended-moons.jpg" width="285" alt="Mended Moons: black porcelain spheres with cracks filled with gold"></a> | <a href="docs/images/bismuth-orchard.jpg"><img src="docs/images/bismuth-orchard.jpg" width="285" alt="Bismuth Orchard: spheres covered in stepped, square crystals in blue, violet and gold"></a> |
+| :--- | :--- |
+| **Kintsugi** · The cracks in **Mended Moons** are filled with gold. | **Bismuth** · Stepped crystals in **Bismuth Orchard**. |
+
 | <a href="docs/images/lilac-quarry.jpg"><img src="docs/images/lilac-quarry.jpg" width="285" alt="Lilac Quarry: clear violet crystals with sharp facets stand in rows under an orange sky"></a> | <a href="docs/images/harlequin-moons.jpg"><img src="docs/images/harlequin-moons.jpg" width="285" alt="Harlequin Moons: spheres covered in patches of green, yellow, blue and pink that shine like opal"></a> |
 | :--- | :--- |
 | **Gemstone** · **Lilac Quarry** is cut from amethyst. | **Opal** · The colors in **Harlequin Moons** run as you move your head. |
@@ -448,8 +457,24 @@ Open **Material → Classic → Smart materials** and pick a look such as **Gold
 | **Gemstone** | Diamond, ruby or any color you pick, with facets and light split into rainbows |
 | **Glass** | You look through the walls at what lies behind them, bent and tinted |
 | **Mirror & energy rings** | Chrome, liquid metal and rings of light |
+| **Bismuth** | Stepped crystals with a skin of rainbow colors |
+| **Kintsugi** | Glazed porcelain, broken and mended with gold or silver |
+| **Resin** | Amber, honey or clear, with bubbles, leaves and insects at real depth. Try it in **Amber Dovecote** |
+| **Fur** | Real hairs that move in the wind, see below |
 
 **Together** has ready mixes such as **Car paint**, **Old copper**, **Winter** and **Jungle ruin**. Each skin costs some GPU time. Gemstones that split the light cost the most.
+
+### Fur
+
+**Environment → Effects → Surfaces → Fur** covers a fractal with hairs, from a short **Teddy** to a **Tiger**, a **Leopard** or a **Panda**. Set the length, the curls, the wind and the colors.
+
+<a href="docs/images/petting-fur.webp"><img src="docs/images/petting-fur.webp" width="470" alt="Two gloves stroke a leopard coat, a tiger coat and long, colorful tufts, and the hairs lie down where the hands go"></a>
+
+*Recorded in VR: a leopard, a tiger and the tufts of **Anemone Hollow**.*
+
+**Stroke it.** In VR, run your hand through it. The hairs lie down the way you went, and the fur purrs. On the desktop, switch on **Stroke with the mouse** under **Size & stroking** and hold the left button. **Stays combed** decides how long the trace is kept.
+
+The fur belongs to the world, so it grows around you when you shrink. **Fit to my size** makes it suit you again.
 
 ### Fire
 
@@ -459,13 +484,29 @@ Open **Material → Classic → Smart materials** and pick a look such as **Gold
 
 **Environment → Effects → Fire** has three kinds. **Flames** stand tall on edges and walls, **Small flames** lick over the whole surface, and **Only heat** makes the air tremble without any fire. Decide what burns: the edges, the hollows, the upper sides or everything. The flames rise against gravity, throw flickering light on the walls around them and take any color, from **Copper fire** to **Violet fire**.
 
+### Lightning
+
+| <a href="docs/images/thunderhead-gorge.jpg"><img src="docs/images/thunderhead-gorge.jpg" width="285" alt="Thunderhead Gorge: a bolt of lightning strikes the floor of a pale gorge"></a> | <a href="docs/images/arcfall-pipeworks.jpg"><img src="docs/images/arcfall-pipeworks.jpg" width="285" alt="Arcfall Pipeworks: violet arcs crawl along dark, twisted pipes"></a> |
+| :--- | :--- |
+| A strike in **Thunderhead Gorge**. | Arcs in **Arcfall Pipeworks**. |
+
+**Environment → Effects → Electric** has two kinds. Arcs crawl along edges and jump across gaps, from **Saint Elmo’s fire** to **Overload**. In VR they leap to your fingers when you come close. **Thunderstorm** sends bolts into the landscape, and the thunder follows later and duller the farther away they strike.
+
 ### Spheres
 
 <a href="docs/images/soap-bubbles.webp"><img src="docs/images/soap-bubbles.webp" width="470" alt="Soap bubbles drift between two glowing, violet shells"></a>
 
 *Soap bubbles in **Soap Film Atrium**.*
 
-**Environment → Effects → Spheres** fills the space around you with floating shapes: soap bubbles, drops of mercury, glass beads, pearls, crystals or **Shapeshifters** that never keep their form. Choose the shape and the material separately.
+**Environment → Effects → Spheres** fills the space around you with floating shapes: soap bubbles, drops of mercury, glass beads, pearls, crystals or **Shapeshifters** that never keep their form. Choose the shape and the material separately. Reach out and push them away, squeeze one between two hands, press two together until they merge, or pop them with a quick poke. On the desktop, a click pops them.
+
+### Touch
+
+Three things your hands can do under **Environment → Effects → Touch**. All of them are off until you switch them on.
+
+- **Midas hand.** Touch a wall and a new skin spreads from there: gold, frost, moss, embers, fur and five more. On the desktop, hold the left mouse button
+- **Sonar.** Clap your hands, or press **K**. A ring of light runs over the walls and the echo tells you how far away they are. With **Only my echo** you see nothing else
+- **Punch.** Hit a wall with your fist, or press **T**, and a shock wave runs through the rock
 
 ## Light, weather and water
 
@@ -477,6 +518,7 @@ Open **Material → Classic → Smart materials** and pick a look such as **Gold
 - **Shooting stars on PC.** **Environment → Effects → Shooting stars** sends meteors through the night sky of any world, from one now and then to a storm. Set the glow, the trails that hang in the air, the colors and how many turn into fireballs. A big one breaks apart and lights up the land. By day there are none
 - **Diving on PC.** Choose **Environment → Weather → Water**. Watch small bubbles rise past you as you dive. Raise **Water distortion** for a subtle shimmer. You can turn either effect off independently. Bubbles start on and distortion starts off
 - **Dark Mode** lets you take the ambient light down to black. Raise **Twilight** to bring the outline of the cave back. Explore with a flashlight, moving colored lights or **Living light**, a glow that follows the edges and hollows of the fractal. Adjust intensity, reach and pulse to suit the room
+- **Your flashlight.** Open its **Settings** beside the switch on the **Scene** tab. Set the size of the cone, the edge, the range, the brightness and the color, or let it flicker like a candle
 - **Light probes** let you illuminate a passage before entering. In VR walking mode, reach over your shoulder, grip and throw. Set the color, brightness, range and lifetime under **Scene → Light probes**
 
 | <a href="docs/images/turning-to-glass.webp"><img src="docs/images/turning-to-glass.webp" width="285" alt="The ribbed arches of Verdigris Reef turn from stone into clear glass"></a> | <a href="docs/images/liquid-metal.webp"><img src="docs/images/liquid-metal.webp" width="285" alt="A hall of columns turns into mirrors and rippling, liquid metal"></a> |
@@ -756,6 +798,16 @@ Choose **Buggy** in the list at the top right. It lands on the nearest surface, 
 - **It gets you back.** Drive off an edge into nothing, or end up on your side, and a moment later you stand on the last safe ground. **Back to safe ground** on the **Buggy** tab does the same at once
 - **It floats**, so a lake is no obstacle
 - **Too small a world?** Where a full-size buggy finds no room, you and the buggy shrink until it does
+
+### Buggy race
+
+<a href="docs/images/buggy-race-tumbler.jpg"><img src="docs/images/buggy-race-tumbler.jpg" width="640" alt="Buggies race on a dark road with violet strips up the inside of a bronze shaft"></a>
+
+*The Tumbler climbs the walls of a bronze shaft and crosses its ceiling.*
+
+Open **Worlds → Journeys → Buggy race** and choose one of eight courses, each laid through a real fractal. Drive one to nine laps against up to seven opponents on **Easy**, **Normal** or **Hard**. There are loops, jumps and stretches on walls and ceilings where magnets hold you. Fall off, and three seconds later you are back on the road. Too slow in a loop, and you drop out of it.
+
+Your best times are kept for each course. If loops upset your stomach in VR, **Loops from behind** shows you those parts from outside the car.
 
 ### Magnetic wheels
 
