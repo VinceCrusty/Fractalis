@@ -928,7 +928,7 @@ The environment has its own volume control for waves, surf, rain, wind and bubbl
 
 The renderer can replay a Journey at a higher quality than you used while flying. Choose **View distance** during export when a large interior needs more distant detail. **Export again** lets you compare settings from the same recording. You can include the track present at the start of the take and set the sound effects separately. They are recorded as you heard them while flying.
 
-**You are in the picture.** A Journey recorded in VR keeps your gloves with every finger, and your body if **Full body** is on. **My gloves** and **My body** on the page before the export leave them out. Strokes through fur are kept too. The ship, the buggy, the water jet and the portal tool don’t appear in Journeys yet.
+**You are in the picture.** A Journey recorded in VR keeps your gloves with every finger, and your body if **Full body** is on. **My gloves** and **My body** on the page before the export leave them out. Strokes through fur are kept too. The buggy is in the picture as well, with you at the wheel or parked. The ship, the water jet, the portal tool and your opponents in a buggy race don’t appear in Journeys yet.
 
 ### Film camera
 
