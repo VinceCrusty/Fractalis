@@ -27,7 +27,7 @@ Fractalis turns mathematical formulas into places. Fly toward a tiny gap in a wa
 - **Race** buggies through loops inside a fractal, or fly through glowing rings that Fractalis lays through the world you are in
 - **Build** your own look with materials, plants, animals, weather, water and light. Turn a fractal into glass, wax or gemstone, let fur grow on it, set it on fire or call up a thunderstorm
 - **Touch** it. Leave gold where your hand has been, clap to hear how large the cave is, or stroke a wall until it purrs
-- **Keep** what you find as a saved world, a photo, a 360° panorama or a video
+- **Keep** what you find as a saved world, a photo, a 360° panorama or a video. In VR, put a camera into the world and let it film you
 
 | <a href="docs/images/ship-maelstrom.webp"><img src="docs/images/ship-maelstrom.webp" width="285" alt="A white and red shuttle, seen from behind, flies through a tunnel of blue, foaming waves"></a> | <a href="docs/images/buggy-caverns.jpg"><img src="docs/images/buggy-caverns.jpg" width="285" alt="A white and orange buggy with open wheels on the green, veined floor of a cave"></a> |
 | :--- | :--- |
@@ -474,6 +474,8 @@ Open **Material → Classic → Smart materials** and pick a look such as **Gold
 
 **Stroke it.** In VR, run your hand through it. The hairs lie down the way you went, and the fur purrs. On the desktop, switch on **Stroke with the mouse** under **Size & stroking** and hold the left button. **Stays combed** decides how long the trace is kept.
 
+**Let it glow.** **Glow when stroked** sends light up the hairs where your hand went. **Glow at rest** makes all of them shimmer, and at 0 the fur stays dark until you touch it. **Glow color** takes you to the color. It looks best in Dark Mode.
+
 The fur belongs to the world, so it grows around you when you shrink. **Fit to my size** makes it suit you again.
 
 ### Fire
@@ -513,12 +515,13 @@ Three things your hands can do under **Environment → Effects → Touch**. All 
 - **Lighting presets** give you a starting point. Change the sun direction, exposure and color, then enable **Sun orbit** to move the sun. Set the shadow quality under **Settings → Graphics**
 - **Background Glow** colors the space behind the fractal. **Skyboxes** puts a panorama around it. To add your own on PC, place a 2:1 equirectangular JPG or PNG in `%LOCALAPPDATA%\Fractalis\Skybox`
 - **Environment → Weather** combines fog, rain, snow, wind, water, lava and waterfalls. Set the surface level from your current view. Adjust wave height and underwater visibility, then compare the **Lagoon**, **Cloud sea** and **Storm** presets
+- **Rain makes things wet on PC.** Walls start to shine, and pools with rings and reflections grow on level ground. When the rain stops, they dry within about two minutes
 - **Fog has a page of its own.** **Environment → Fog** separates **Ground mist** from **Distance fog**. Shrink and the fog grows around you like everything else, because it belongs to the fractal. Under **Weight & light**, heavy mist flows into hollows and pours over edges like dry ice, **Light shafts** let the sun fall through gaps, and the color can change from the ground to the top
 - **Glass on PC.** **Environment → Effects → Surfaces → Glass** makes the fractal transparent. Start with **Clear glass**, **Stained glass**, **Bottle glass**, **Crystal** or **Rippled glass**, then set how much it bends the view and how deep the light gets. **General** has ready mixes such as **Liquid chrome**, **Liquid metal** and **Mercury swamp**
 - **Shooting stars on PC.** **Environment → Effects → Shooting stars** sends meteors through the night sky of any world, from one now and then to a storm. Set the glow, the trails that hang in the air, the colors and how many turn into fireballs. A big one breaks apart and lights up the land. By day there are none
 - **Diving on PC.** Choose **Environment → Weather → Water**. Watch small bubbles rise past you as you dive. Raise **Water distortion** for a subtle shimmer. You can turn either effect off independently. Bubbles start on and distortion starts off
 - **Dark Mode** lets you take the ambient light down to black. Raise **Twilight** to bring the outline of the cave back. Explore with a flashlight, moving colored lights or **Living light**, a glow that follows the edges and hollows of the fractal. Adjust intensity, reach and pulse to suit the room
-- **Your flashlight.** Open its **Settings** beside the switch on the **Scene** tab. Set the size of the cone, the edge, the range, the brightness and the color, or let it flicker like a candle
+- **Your flashlight.** Open its **Settings** beside the switch on the **Scene** tab. Set the size of the cone, the edge, the range, the brightness and the color, or let it flicker like a candle. **Hot spot and rings** gives the beam the bright middle of a real lamp
 - **Light probes** let you illuminate a passage before entering. In VR walking mode, reach over your shoulder, grip and throw. Set the color, brightness, range and lifetime under **Scene → Light probes**
 
 | <a href="docs/images/turning-to-glass.webp"><img src="docs/images/turning-to-glass.webp" width="285" alt="The ribbed arches of Verdigris Reef turn from stone into clear glass"></a> | <a href="docs/images/liquid-metal.webp"><img src="docs/images/liquid-metal.webp" width="285" alt="A hall of columns turns into mirrors and rippling, liquid metal"></a> |
@@ -906,13 +909,14 @@ The environment has its own volume control for waves, surf, rain, wind and bubbl
 
 **Quick screenshots on PC.** With the panel open, press **F12** to save the view with its controls to **MyPhotos**. In PC VR, the shortcut captures the left eye, including the panel and pointer. Turn on **Settings → Graphics → VR Desktop Mirror** if you also want people at the monitor to see your menu. For a clean image without the controls, use **Recording → Photo**.
 
-**Recording** on PC offers three ways to capture a scene.
+**Recording** on PC offers four ways to capture a scene.
 
 | Tool | Good for | How it works |
 | --- | --- | --- |
 | **Photo** | A print, wallpaper or a view to revisit in VR | Frame a perspective shot or a 360° panorama. Use supersampling or **Ray light** on supported scenes for softer shadows and indirect light |
 | **Keyframe Animation** | A planned camera move or time-lapse | Set a key at 0 seconds, move to a new viewpoint at 5 seconds and record the next key. Preview the transition and edit individual keys. Keyframe exports are silent |
-| **Journey Recording** | A spontaneous flight or an on-screen tutorial | Record your path, changes of scale, scene edits and world switches. Render the path afterward with your choice of quality, camera smoothing, music and ambient sound |
+| **Journey Recording** | A spontaneous flight or an on-screen tutorial | Record your path, changes of scale, scene edits and world switches. Render the path afterward with your choice of quality, camera smoothing, music and sound effects |
+| **Film camera** | A film of yourself in PC VR | Put a camera into the world. It films you with body and helmet while you play |
 
 **To record a clean flight**, leave **Hide UI and pause** on, press **Start recording journey** and close the menu. Menu time and idle periods are skipped. Switch it off for a tutorial that shows the interface. Stop the recording, choose the export settings and keep the result open to render another version with **Export again**.
 
@@ -922,13 +926,21 @@ The environment has its own volume control for waves, surf, rain, wind and bubbl
 
 **Session slots** hold separate takes until you quit the app. Capture a flight into a cavern, record a walk as a second take, then arrange the sections before export. A deliberate scene change remains a cut. Playback reconstructs motion between recorded samples, and **Camera smoothing** can reduce headset micro-movements in the exported shot.
 
-The renderer can replay a Journey at a higher quality than you used while flying. Choose **View distance** during export when a large interior needs more distant detail. **Export again** lets you compare settings from the same recording. You can include the track present at the start of the take and control the ambient sound mix separately.
+The renderer can replay a Journey at a higher quality than you used while flying. Choose **View distance** during export when a large interior needs more distant detail. **Export again** lets you compare settings from the same recording. You can include the track present at the start of the take and set the sound effects separately. They are recorded as you heard them while flying.
+
+**You are in the picture.** A Journey recorded in VR keeps your gloves with every finger, and your body if **Full body** is on. **My gloves** and **My body** on the page before the export leave them out. Strokes through fur are kept too. The ship, the buggy, the water jet and the portal tool don’t appear in Journeys yet.
+
+### Film camera
+
+Go to **Recording → Film camera** in PC VR. **Put it in front of me** sets the camera down two meters ahead of you, **Put it here** where your head is. A small screen floats at its place and shows what it sees. **Camera follows me** turns it after you and zooms in when you are far away. **Show on the monitor** puts its picture on your PC screen.
+
+Choose 720p, 1080p or 1440p, 30 or 60 FPS and one of three qualities, then press **Record a film**. You get an MP4 with all sound effects, without the music. Switch on **Full body** to be seen from head to toe. The camera draws its picture in addition to yours, so 60 FPS costs twice as much graphics power as 30.
 
 ### Keep a Journey as a file
 
 A Journey doesn’t have to become a video right away. After a recording, in the headset or on the desktop, press **Save as a file, make the video later** and give it a name. The file holds your path, the worlds and the light instead of a picture, so it stays small and you decide on size and quality later.
 
-On the desktop, press **Load Journeys** under **Recording → Journey Recording** and pick as many files as you like. **Up**, **Down** and **Sort by name** put them in order. **Remove** only takes one off the list. **Review & export all** then makes one MP4 of them all.
+Files can only be loaded and put together in Desktop Mode, not in VR. There, press **Load Journeys** under **Recording → Journey Recording** and pick as many files as you like. **Up**, **Down** and **Sort by name** put them in order. **Remove** only takes one off the list. **Review & export all** then makes one MP4 of them all.
 
 Two things stay outside the file. Pictures of the menu are left out, so export a tutorial before you quit. And the song is only noted by its place on your PC, so keep it there.
 
